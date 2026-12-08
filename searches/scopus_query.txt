@@ -1,0 +1,4 @@
+TITLE-ABS-KEY ( "digital twin*" AND ( "anomal*" OR "fault inject*" OR "synthetic data" OR "fault synthes*" OR "degradation" OR "stress test*" OR "resilien*" ) AND ( "time series" OR "time-series" OR "telemetry" OR "sensor*" OR "industrial" OR "IIoT" OR "cyber-physical" OR "CPS" ) )
+AND PUBYEAR > 2018 AND PUBYEAR < 2027
+AND ( LIMIT-TO ( LANGUAGE , "English" ) )
+AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) OR LIMIT-TO ( DOCTYPE , "re" ) )

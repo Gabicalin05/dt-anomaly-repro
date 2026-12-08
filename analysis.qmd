@@ -1,0 +1,104 @@
+---
+title: "Reproducibility report - In-stream generative anomaly injection for industrial DTs"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    code-fold: true
+jupyter: python3
+execute:
+  echo: true
+  warning: false
+---
+
+Every number reported in the paper is recomputed here from the screening workbook. The rendered HTML is committed in `docs/`.
+
+## Input snapshot
+
+```{python}
+import hashlib, pathlib, sys
+import pandas as pd
+WB = pathlib.Path("data/sr_log_1460.xlsx")
+print("SHA-256:", hashlib.sha256(WB.read_bytes()).hexdigest())
+df = pd.read_excel(WB, sheet_name="Screening")
+print("Records:", len(df))
+```
+
+## PRISMA 2020 counts
+
+```{python}
+SNOWBALL = 6
+c = {
+    "identified (Scopus 758 + WoS 794)": 1552,
+    "deduplicated": len(df),
+    "flagged by automated filter": int((df.Auto_PreScreen == "Excluded").sum()),
+    "reinstated after manual check": int((df.Final_Status == "Included (Core 26 - Rescued)").sum()),
+    "excluded by automation": int((df.Final_Status == "Excluded (Automated - EC1)").sum()),
+    "screened manually": int((df.Final_Status != "Excluded (Automated - EC1)").sum()),
+    "excluded EC2": int((df.Final_Status == "Excluded (Manual - EC2)").sum()),
+    "excluded EC3": int((df.Final_Status == "Excluded (Manual - EC3)").sum()),
+    "included from databases": int(df.Final_Status.str.startswith("Included").sum()),
+    "snowballing": SNOWBALL,
+}
+c["duplicates"] = c["identified (Scopus 758 + WoS 794)"] - c["deduplicated"]
+c["total included"] = c["included from databases"] + SNOWBALL
+c["synthesised in depth"] = int((df.In_Core_26 == "Yes").sum()) + SNOWBALL
+assert c["deduplicated"] == 1460 and c["excluded by automation"] == 563
+assert c["total included"] == 111 and c["synthesised in depth"] == 26
+pathlib.Path("outputs/tables").mkdir(parents=True, exist_ok=True)
+pd.Series(c, name="n").to_csv("outputs/tables/prisma_counts.csv")
+pd.Series(c, name="n").to_frame()
+```
+
+## Automated pre-screening (EC1)
+
+```{python}
+df.loc[df.Auto_PreScreen == "Excluded", "Auto_Reason_Code"].value_counts().to_frame("n")
+```
+
+## Publication growth (889 records retained for manual screening)
+
+```{python}
+r = df[df.Auto_Reason_Code == "PASS_AUTO"]
+y = r.Year.value_counts().sort_index()
+agr = ((y[2026] / y[2019]) ** (1 / 7) - 1) * 100
+agr_sens = ((y[2025] / y[2020]) ** (1 / 5) - 1) * 100
+print(f"AGR 2019-2026 = {agr:.2f}%  |  excluding endpoint years (2020-2025) = {agr_sens:.1f}%")
+print(f"Share 2025-2026 = {(y[2025] + y[2026]) / y.sum() * 100:.1f}%")
+y.to_frame("records")
+```
+
+## Document types (889)
+
+```{python}
+(r.Document_Type.str.split(";").str[0].value_counts(normalize=True) * 100).round(1).to_frame("%")
+```
+
+## Studies synthesised in depth (database part)
+
+```{python}
+core = df[df.In_Core_26 == "Yes"].copy()
+core["Strand"] = core.Manual_Reason_Code.str.extract(r"\((S\d)\)", expand=False)
+core["Object_under_test"] = core.Decision.str.extract(r"OUT: ([^;]+);", expand=False)
+core["Mechanism"] = core.Decision.str.extract(r"Mechanism: (.+)\)$", expand=False)
+core[["Record_ID", "Year", "Title", "Strand", "Object_under_test", "Mechanism"]]
+```
+
+```{python}
+core.Object_under_test.value_counts(dropna=False).to_frame("n")
+```
+
+## Near-miss exclusions (generative / augmentation studies excluded under EC2-EC3)
+
+```{python}
+pat = r"gan\b|generative|adversarial|diffusion|ddpm|autoencoder|auto-encoder|vae\b|augment|synthetic|data generation|imbalanc"
+nm = df[df.Final_Status.str.startswith("Excluded (Manual") & df.Title.str.contains(pat, case=False, regex=True)]
+print(len(nm), "records")
+nm[["Record_ID", "Final_Status", "Title"]]
+```
+
+## Environment
+
+```{python}
+print(sys.version); print("pandas", pd.__version__)
+```

@@ -1,0 +1,160 @@
+---
+title: "Corpus construction and bibliometric analysis"
+format:
+  html:
+    embed-resources: true
+    toc: true
+engine: knitr
+execute:
+  warning: false
+  message: false
+---
+
+Merges the Scopus and Web of Science exports, removes duplicates, runs the bibliometric
+analysis of Sect. 2.2 on the 889 records retained after automated pre-screening, and exports
+the merged corpus for screening. Requires the raw exports in `data/raw/` (not distributed, see README).
+
+## Setup
+
+```{r}
+#| label: setup
+library(bibliometrix)
+library(dplyr)
+library(readxl)
+
+f_scopus <- "data/raw/scopus_queryA.csv"
+f_wos    <- "data/raw/wos_export.bib"
+has_raw  <- all(file.exists(f_scopus, f_wos))
+if (!has_raw) {
+  cat("Raw exports not found in data/raw/: remaining chunks were not run. Do not commit this render.\n")
+} else {
+  print(tools::md5sum(c(f_scopus, f_wos)))   # must match the MD5 values in README
+}
+knitr::opts_chunk$set(eval = has_raw)
+```
+
+## Merge and deduplication
+
+```{r}
+#| label: merge
+df_scopus <- convert2df(f_scopus, dbsource = "scopus", format = "csv")
+df_wos    <- convert2df(f_wos,    dbsource = "wos",    format = "bibtex")
+
+dt_corpus <- mergeDbSources(df_scopus, df_wos, remove.duplicated = TRUE)
+
+# Standardise columns for bibliometrix
+if ("AF" %in% names(dt_corpus))     dt_corpusAU<-dtcorpusAF
+if ("CR_raw" %in% names(dt_corpus)) dt_corpusCR<-dtcorpusCR_raw
+
+n_id <- nrow(df_scopus) + nrow(df_wos)
+cat("Identified:", n_id, "| unique:", nrow(dt_corpus),
+    "| duplicates removed:", n_id - nrow(dt_corpus), "\n")
+# Paper: 1,552 identified, 1,460 unique, 92 duplicates
+```
+
+## Records retained after automated pre-screening
+
+```{r}
+#| label: screened
+sr   <- read_excel("data/screening/sr_log_1460.xlsx", sheet = "Screening")
+keep <- toupper(trimws(srDOI[srAuto_Reason_Code == "PASS_AUTO"]))
+dt_screened <- dt_corpus[toupper(trimws(dt_corpus$DI)) %in% keep, ]
+cat("Records retained after EC1:", nrow(dt_screened), "(paper: 889)\n")
+```
+
+## Descriptive bibliometrics (Sect. 2.2, Figs. 3-4)
+
+```{r}
+#| label: biblio
+results <- biblioAnalysis(dt_screened, sep = ";")
+summary(results, k = 10, pause = FALSE)
+```
+
+```{r}
+#| label: authors-sources
+authorProdOverTime(dt_screened, k = 10, graph = TRUE)
+bradford(dt_screened)$graph
+dominance(results, k = 30)
+```
+
+```{r}
+#| label: citations
+citations(dt_screened, field = "article", sep = ";")$Cited
+rpys(dt_screened, sep = ";", graph = TRUE)$spectrogram
+```
+
+```{r}
+#| label: trend-topics
+fieldByYear(dt_screened, field = "DE", min.freq = 3, n.items = 2, graph = TRUE)$graph
+```
+
+```{r}
+#| label: keyword-network
+NetMatrix <- biblioNetwork(dt_screened, analysis = "co-occurrences",
+                           network = "author_keywords", sep = ";")
+networkPlot(NetMatrix, normalize = "association", n = 50,
+            type = "fruchterman", Title = "Keyword co-occurrence",
+            size = TRUE, labelsize = 0.8)
+```
+
+```{r}
+#| label: conceptual-structure
+conceptualStructure(dt_screened, field = "ID", method = "CA", minDegree = 5,
+                    clust = 4, stemming = FALSE, documents = 10)
+```
+
+```{r}
+#| label: thematic-evolution
+# Cutting points inside the 2019-2026 window: 2019-2022, 2023-2024, 2025-2026
+te <- thematicEvolution(dt_screened, field = "ID", years = c(2022, 2024), n = 350, minFreq = 4)
+plotThematicEvolution(teNodes,teEdges)
+```
+
+```{r}
+#| label: three-fields
+threeFieldsPlot(dt_screened, fields = c("AU", "DE", "SO"), n = c(10, 10, 10))
+```
+
+## Export of the merged corpus for screening
+
+Records without DOI, retracted, out-of-window and off-domain records are removed afterwards
+by `src/filter_results.py` (EC1).
+
+```{r}
+#| label: export
+write.csv(dt_corpus, "data/raw/merged_db.csv", row.names = FALSE, na = "")
+
+raw_corpus <- dt_corpus
+if ("TI_raw" %in% names(raw_corpus)) raw_corpusTI<-rawcorpusTI_raw
+if ("AB_raw" %in% names(raw_corpus)) raw_corpusAB<-rawcorpusAB_raw
+
+to_asreview <- function(M, prefix, file) {
+  out <- M %>%
+    transmute(
+      record_id     = paste0(prefix, "_", row_number()),
+      title         = TI,
+      abstract      = AB,
+      authors       = AU,
+      year          = PY,
+      doi           = DI,
+      keywords      = DE,
+      journal       = SO,
+      document_type = DT,
+      source_db     = DB
+    )
+  cat(file, ": ", nrow(out), " records, ",
+      sum(is.na(outabstract)|trimws(outabstract) == ""), " without abstract\n", sep = "")
+  write.csv(out, file, row.names = FALSE, na = "", fileEncoding = "UTF-8")
+  invisible(out)
+}
+
+out <- to_asreview(raw_corpus, "dt_review", "data/raw/DT-SCREENING-IMPORT.csv")
+```
+
+## Session info
+
+```{r}
+#| label: session
+#| eval: true
+sessionInfo()
+```

@@ -1,0 +1,14 @@
+data/raw/
+.quarto/
+*_files/
+.Rproj.user/
+.Rhistory
+renv/library/
+renv/staging/
+__pycache__/
+.ipynb_checkpoints/
+.idea
+/.quarto/
+**/*.quarto_ipynb
+CITATION.cff
+.venv

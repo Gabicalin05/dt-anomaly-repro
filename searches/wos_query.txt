@@ -1,0 +1,6 @@
+TS=("digital twin*") 
+AND TS=("anomal*" OR "fault*" OR "degradation") 
+AND TS=("generative" OR "GAN" OR "VAE" OR "autoencoder*" OR "synthetic data" OR "data augmentation" OR "deep learning" OR "machine learning")
+AND PY=(2016-2026) 
+AND DT=(Article OR Proceeding Paper) 
+AND LA=(English)
