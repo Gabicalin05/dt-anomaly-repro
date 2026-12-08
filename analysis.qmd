@@ -56,7 +56,7 @@ pd.Series(c, name="n").to_frame()
 df.loc[df.Auto_PreScreen == "Excluded", "Auto_Reason_Code"].value_counts().to_frame("n")
 ```
 
-## Publication growth (889 records retained for manual screening)
+## Publication growth (897 records retained for manual screening)
 
 ```{python}
 r = df[df.Auto_Reason_Code == "PASS_AUTO"]
@@ -68,7 +68,7 @@ print(f"Share 2025-2026 = {(y[2025] + y[2026]) / y.sum() * 100:.1f}%")
 y.to_frame("records")
 ```
 
-## Document types (889)
+## Document types (897)
 
 ```{python}
 (r.Document_Type.str.split(";").str[0].value_counts(normalize=True) * 100).round(1).to_frame("%")

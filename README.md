@@ -3,16 +3,16 @@
 PRISMA 2020 is used as a **reporting guideline**; the review method follows systematic mapping guidelines (Petersen et al., 2015).
 
 ## Contents
-| Path | Content |
-|---|---|
-| `searches/` | Final Scopus and WoS query strings, filters, run dates, hit counts, export formats |
-| `data/screening/sr_log_1460.xlsx` | Screening workbook: 1,460 deduplicated records with DOI, metadata, automated and manual decision and reason code |
-| `support.qmd` | Merge and deduplication (bibliometrix), bibliometric analysis of the 889 screened records, export for screening |
-| `src/filter_results.py` | Automated pre-screening (EC1 rules) |
-| `analysis.qmd` | Recomputes every count reported in the paper from the workbook |
-| `R/prisma_flow.R` | PRISMA 2020 flow diagram (PRISMA2020 R package) |
-| `docs/support.html`, `docs/analysis.html` | Rendered outputs of a complete run |
-| `environment.yml`, `environment.lock.yml`, `renv.lock` | Isolated Python/Quarto (conda) and R (renv) environments |
+| Path | Content                                                                                                          |
+|---|------------------------------------------------------------------------------------------------------------------|
+| `searches/` | Final Scopus and WoS query strings, filters, run dates, hit counts, export formats                               |
+| `data/sr_log_1460.xlsx` | Screening workbook: 1,460 deduplicated records with DOI, metadata, automated and manual decision and reason code |
+| `support.qmd` | Merge and deduplication (bibliometrix), bibliometric analysis of the 897 screened records, export for screening  |
+| `src/filter_results.py` | Automated pre-screening (EC1 rules)                                                                              |
+| `analysis.qmd` | Recomputes every count reported in the paper from the workbook                                                   |
+| `R/prisma_flow.R` | PRISMA 2020 flow diagram (PRISMA2020 R package)                                                                  |
+| `docs/support.html`, `docs/analysis.html` | Rendered outputs of a complete run                                                                               |
+| `environment.yml`, `environment.lock.yml`, `renv.lock` | Isolated Python/Quarto (conda) and R (renv) environments                                                         |
 
 ## Why Scopus and Web of Science
 1. Broad multidisciplinary coverage of the engineering, computer-science and industrial-informatics venues where DT research is published.
