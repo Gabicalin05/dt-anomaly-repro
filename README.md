@@ -27,7 +27,7 @@ Elsevier (Scopus) and Clarivate (WoS) terms do not allow redistribution of expor
 | `scopus_queryA_extend.csv` | Scopus, Query A | CSV, all fields | 758       |
 | `wos_query4.bib` | WoS Core Collection, Query 4 | BibTeX, full record + cited references | 794 |
 
-Every record is listed with its DOI in the screening workbook. `docs/support.html` is the rendered output of a complete run on these files.
+Every record is listed with its DOI in the screening workbook.
 
 ## How to reproduce
 Tested on: Windows 11, 3rd December 2026.
@@ -40,12 +40,12 @@ conda activate dt-sr
 Rscript -e 'install.packages("renv"); renv::restore(prompt = FALSE)'
 make verify
 ```
-Outputs: `outputs/tables/prisma_counts.csv`, `outputs/figures/prisma_flow.png|pdf`, `docs/analysis.html`.
+Outputs: `outputs/tables/prisma_counts.csv`, `outputs/figures/prisma_flow.png|pdf`.
 
 **B. Full run from the databases**
 1. Run the queries in `searches/` and export in the formats listed above.
 2. Save the files in `raw/` under the names above. Identical MD5 means an identical snapshot; a new export will differ because database contents change over time.
-3. `make full` produces `docs/support.html`, `raw/merged_db.csv`, `raw/DT-ASREVIEW-IMPORT.csv` and `raw/filtered.csv`.
+3. `make full` produces `docs/support.html`, `raw/merged_db.csv`, `raw/DT-SCREENING-IMPORT.csv` and `raw/filtered.csv`.
 
 On Windows, `make` needs WSL or Git Bash; otherwise run the commands in the Makefile one by one.
 
