@@ -32,10 +32,10 @@ Elsevier (Scopus) and Clarivate (WoS) terms do not allow redistribution of expor
 | `scopus_query.csv` | Scopus | CSV, all fields | 758 |
 | `wos_query.bib` | WoS Core Collection | BibTeX, full record + cited references | 794 |
 
-Every record is listed with its DOI in the screening workbook.
+Every record is listed with its DOI in the screening workbook. `docs/support.html` is the rendered output of a complete run on these files.
 
 ## How to reproduce
-Tested on: Windows 11, December 2026.
+Tested on: Windows 11, 3rd December 2026.
 
 **A. Verify the reported results from the workbook (no database access needed)**
 ```bash
