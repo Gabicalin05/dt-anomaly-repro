@@ -1,0 +1,782 @@
+"direction","openalex_id","doi","title","year","cited_by_count"
+"backward","https://openalex.org/W3096831136","https://doi.org/10.1145/3422622","Generative adversarial networks",2020,22998
+"backward","https://openalex.org/W2173520492","https://doi.org/10.48550/arxiv.1511.06434","Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",2015,18021
+"backward","https://openalex.org/W2122646361","https://doi.org/10.1145/1541880.1541882","Anomaly detection: A survey",2009,16268
+"backward","https://openalex.org/W2910597635","https://doi.org/10.1109/tii.2018.2873186","Digital Twin in Industry: State-of-the-Art",2019,6364
+"backward","https://openalex.org/W2890904471","https://doi.org/10.1016/j.ifacol.2018.08.474","Digital Twin in manufacturing: A categorical literature review and classification",2018,5258
+"backward","https://openalex.org/W2982936646","https://doi.org/10.1109/access.2020.2998358","Digital Twin: Enabling Technologies, Challenges and Open Research",2020,4445
+"backward","https://openalex.org/W2597150627","https://doi.org/10.1007/s00170-017-0233-1","Digital twin-driven product design, manufacturing and service with big data",2017,3669
+"backward","https://openalex.org/W2046074714","https://doi.org/10.2514/6.2012-1818","The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles",2012,3573
+"backward","https://openalex.org/W2964268978","https://doi.org/10.1609/aaai.v31i1.10804","SeqGAN: Sequence Generative Adversarial Nets with Policy Gradient",2017,2809
+"backward","https://openalex.org/W2950361482","https://doi.org/10.1145/3292500.3330672","Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",2019,2717
+"backward","https://openalex.org/W2910068345","https://doi.org/10.48550/arxiv.1901.03407","Deep Learning for Anomaly Detection: A Survey",2019,2664
+"backward","https://openalex.org/W2951523806","https://doi.org/10.48550/arxiv.1506.05751","Deep Generative Image Models using a Laplacian Pyramid of Adversarial Networks",2015,2309
+"backward","https://openalex.org/W2755214325","https://doi.org/10.1016/j.promfg.2017.07.198","A Review of the Roles of Digital Twin in CPS-based Production Systems",2017,2298
+"backward","https://openalex.org/W2783918566","https://doi.org/10.1109/access.2018.2793265","Digital Twin and Big Data Towards Smart Manufacturing and Industry 4.0: 360 Degree Comparison",2018,2283
+"backward","https://openalex.org/W2127979711","https://doi.org/10.1145/2689746.2689747","Anomaly Detection Using Autoencoders with Nonlinear Dimensionality Reduction",2014,2042
+"backward","https://openalex.org/W2982689699","https://doi.org/10.1016/j.jmsy.2019.10.001","Enabling technologies and tools for digital twin",2019,1973
+"backward","https://openalex.org/W2988359971","https://doi.org/10.1109/access.2019.2953499","A Survey on Digital Twin: Definitions, Characteristics, Applications, and Design Implications",2019,1971
+"backward","https://openalex.org/W2346505350","https://doi.org/10.1016/j.ifacol.2015.06.141","About The Importance of Autonomy and Digital Twins for the Future of Manufacturing",2015,1916
+"backward","https://openalex.org/W2757110387","https://doi.org/10.1109/access.2017.2756069","Digital Twin Shop-Floor: A New Shop-Floor Paradigm Towards Smart Manufacturing",2017,1740
+"backward","https://openalex.org/W2339754110","https://doi.org/10.1007/978-3-319-46487-9_43","Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks",2016,1709
+"backward","https://openalex.org/W2605428484","https://doi.org/10.1016/j.cirp.2017.04.040","Shaping the digital twin for design and production engineering",2017,1574
+"backward","https://openalex.org/W4285098908","https://doi.org/10.1016/j.jmsy.2022.06.015","Digital twin modeling",2022,1531
+"backward","https://openalex.org/W2794230447","https://doi.org/10.1080/00207543.2018.1443229","Digital twin-driven product design framework",2018,1481
+"backward","https://openalex.org/W2765308781","https://doi.org/10.1109/lra.2018.2801475","A Multimodal Anomaly Detector for Robot-Assisted Feeding Using an LSTM-Based Variational Autoencoder",2018,1432
+"backward","https://openalex.org/W2108366027","https://doi.org/10.1155/2011/154798","Reengineering Aircraft Structural Life Prediction Using a Digital Twin",2011,1421
+"backward","https://openalex.org/W4296913260","https://doi.org/10.1109/comst.2022.3208773","Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future Prospects",2022,1410
+"backward","https://openalex.org/W2804780212","https://doi.org/10.1016/j.cirp.2018.04.055","Digital twin driven prognostics and health management for complex equipment",2018,1207
+"backward","https://openalex.org/W2778924750","https://doi.org/10.1109/tmi.2017.2785879","DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction",2017,1186
+"backward","https://openalex.org/W2979485672","https://doi.org/10.1016/j.compind.2019.103130","Review of digital twin applications in manufacturing",2019,1082
+"backward","https://openalex.org/W3164356889","https://doi.org/10.1016/j.jmsy.2021.05.011","Digital twins-based smart manufacturing system design in Industry 4.0: A review",2021,935
+"backward","https://openalex.org/W3011950450","https://doi.org/10.3390/su12062307","Urban Digital Twins for Smart Cities and Citizens: The Case Study of Herrenberg, Germany",2020,900
+"backward","https://openalex.org/W2581964379","https://doi.org/10.1109/access.2017.2657006","C2PS: A Digital Twin Architecture Reference Model for the Cloud-Based Cyber-Physical Systems",2017,889
+"backward","https://openalex.org/W3107782157","https://doi.org/10.1017/dce.2020.16","Construction with digital twin information systems",2020,837
+"backward","https://openalex.org/W3112130234","https://doi.org/10.1016/j.aei.2020.101225","Digital Twin as a Service (DTaaS) in Industry 4.0: An Architecture Reference Model",2020,825
+"backward","https://openalex.org/W2904138018","https://doi.org/10.1080/00207543.2018.1552032","Digital Twin for rotating machinery fault diagnosis in smart manufacturing",2018,642
+"backward","https://openalex.org/W3028926798","https://doi.org/10.1016/j.autcon.2020.103277","Digital twin-enabled anomaly detection for built asset monitoring in operation and maintenance",2020,622
+"backward","https://openalex.org/W4396685186","https://doi.org/10.1109/access.2024.3397775","Advancements in Generative AI: A Comprehensive Review of GANs, GPT, Autoencoders, Diffusion Model, and Transformers",2024,615
+"backward","https://openalex.org/W2910881901","https://doi.org/10.1016/j.compind.2019.01.001","Generative adversarial networks for data augmentation in machine fault diagnosis",2019,604
+"backward","https://openalex.org/W2722925682","https://doi.org/10.1016/j.promfg.2017.04.043","The Digital Twin: Demonstrating the Potential of Real Time Data Acquisition in Production Systems",2017,593
+"backward","https://openalex.org/W3199754434","https://doi.org/10.3390/s21196340","A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",2021,583
+"backward","https://openalex.org/W2986110703","https://doi.org/10.1080/0951192x.2019.1686173","The use of Digital Twin for predictive maintenance in manufacturing",2019,574
+"backward","https://openalex.org/W2765598251","https://doi.org/10.1109/access.2017.2766453","A Digital Twin-Based Approach for Designing and Multi-Objective Optimization of Hollow Glass Production Line",2017,555
+"backward","https://openalex.org/W2806878106","https://doi.org/10.1007/s12652-018-0881-5","Digital twin-driven manufacturing cyber-physical system for parallel controlling of smart workshop",2018,551
+"backward","https://openalex.org/W4318827691","https://doi.org/10.1109/access.2023.3241588","A Review on Digital Twin Technology in Smart Grid, Transportation System and Smart City: Challenges and Future",2023,544
+"backward","https://openalex.org/W2939487178","https://doi.org/10.1109/tpel.2019.2911594","A Digital Twin Approach for Fault Diagnosis in Distributed Photovoltaic Systems",2019,537
+"backward","https://openalex.org/W3087090211","https://doi.org/10.1109/bigdata50022.2020.9378139","TadGAN: Time Series Anomaly Detection Using Generative Adversarial Networks",2020,534
+"backward","https://openalex.org/W4324032847","https://doi.org/10.1016/j.heliyon.2023.e14534","Overview of predictive maintenance based on digital twin technology",2023,505
+"backward","https://openalex.org/W2566832195","https://doi.org/10.1109/cvpr.2017.202","Stacked Generative Adversarial Networks",2017,498
+"backward","https://openalex.org/W4205934968","https://doi.org/10.1016/j.jii.2021.100289","Digital twin in smart manufacturing",2022,481
+"backward","https://openalex.org/W2922080824","https://doi.org/10.1016/j.cirp.2019.04.011","Digital twin driven human–robot collaborative assembly",2019,478
+"backward","https://openalex.org/W2964336507","https://doi.org/10.1016/j.neucom.2019.07.034","Multi-head CNN–RNN for multi-time series anomaly detection: An industrial case study",2019,477
+"backward","https://openalex.org/W2801346558","https://doi.org/10.1063/1.5031520","The role of data fusion in predictive maintenance using digital twin",2018,470
+"backward","https://openalex.org/W4281750882","https://doi.org/10.3390/app12115727","Applications of Digital Twin across Industries: A Review",2022,458
+"backward","https://openalex.org/W4285891733","https://doi.org/10.3390/s22145396","Design, Modeling and Implementation of Digital Twins",2022,450
+"backward","https://openalex.org/W3086419524","https://doi.org/10.1109/tii.2020.3022432","Variational LSTM Enhanced Anomaly Detection for Industrial Big Data",2020,450
+"backward","https://openalex.org/W3015959599","https://doi.org/10.1109/icassp40776.2020.9053558","Anomaly Detection for Time Series Using VAE-LSTM Hybrid Model",2020,445
+"backward","https://openalex.org/W3031421697","https://doi.org/10.1016/j.ymssp.2021.107614","Digital twin, physics-based model, and machine learning applied to damage detection in structures",2021,444
+"backward","https://openalex.org/W2579850834","https://doi.org/10.2514/1.j055201","Dynamic Bayesian Network for Aircraft Wing Health Monitoring Digital Twin",2017,442
+"backward","https://openalex.org/W3184578020","https://doi.org/10.1016/j.ress.2021.107938","Intelligent fault diagnosis of machinery using digital twin-assisted deep transfer learning",2021,433
+"backward","https://openalex.org/W4214478937","https://doi.org/10.1016/j.enbuild.2022.111988","A Digital Twin predictive maintenance framework of air handling units based on automatic fault detection and diagnostics",2022,424
+"backward","https://openalex.org/W4322102361","https://doi.org/10.1016/j.ress.2023.109186","Digital twin-driven partial domain adaptation network for intelligent fault diagnosis of rolling bearing",2023,415
+"backward","https://openalex.org/W2799347500","https://doi.org/10.1080/00207543.2018.1471243","Digital twin-driven rapid individualised designing of automated flow-shop manufacturing system",2018,414
+"backward","https://openalex.org/W3198059351","https://doi.org/10.1109/tnnls.2021.3105827","An Evaluation of Anomaly Detection and Diagnosis in Multivariate Time Series",2021,404
+"backward","https://openalex.org/W3205056669","https://doi.org/10.1109/access.2021.3120843","Digital Twins From Smart Manufacturing to Smart Cities: A Survey",2021,403
+"backward","https://openalex.org/W3022506809","https://doi.org/10.1016/j.aei.2020.101105","Anomaly detection of defects on concrete structures with the convolutional autoencoder",2020,393
+"backward","https://openalex.org/W2997340913","https://doi.org/10.1016/j.rcim.2019.101895","Digital twin-driven rapid reconfiguration of the automated manufacturing system via an open architecture model",2019,390
+"backward","https://openalex.org/W4292084222","https://doi.org/10.1016/j.cities.2022.103905","The adoption of urban digital twins",2022,382
+"backward","https://openalex.org/W2970724283","https://doi.org/10.1109/tii.2019.2938527","Spatiotemporal Anomaly Detection Using Deep Learning for Real-Time Video Surveillance",2019,372
+"backward","https://openalex.org/W4207055770","https://doi.org/10.1080/0951192x.2022.2027014","Digital twin in manufacturing: conceptual framework and case studies",2022,370
+"backward","https://openalex.org/W2998758436","https://doi.org/10.1103/physrevd.101.075042","Anomaly detection with density estimation",2020,370
+"backward","https://openalex.org/W2991817166","https://doi.org/10.1007/s10845-019-01516-6","A six-layer architecture for the digital twin: a manufacturing case study implementation",2019,367
+"backward","https://openalex.org/W3021321491","https://doi.org/10.1016/j.jmsy.2020.04.012","Digital twin-based designing of the configuration, motion, control, and optimization model of a flow-type smart manufacturing system",2020,360
+"backward","https://openalex.org/W3008876591","https://doi.org/10.1049/iet-cim.2020.0009","Integration of digital twin and deep learning in cyber‐physical systems: towards smart manufacturing",2020,332
+"backward","https://openalex.org/W2943118732","https://doi.org/10.1038/s41598-019-42516-z","Electrocardiogram generation with a bidirectional LSTM-CNN generative adversarial network",2019,329
+"backward","https://openalex.org/W2987793235","https://doi.org/10.1109/tii.2019.2952917","LSTM Learning With Bayesian and Gaussian Processing for Anomaly Detection in Industrial IoT",2019,329
+"backward","https://openalex.org/W2954713261","https://doi.org/10.1016/j.procir.2019.03.072","Methodology for enabling Digital Twin using advanced physics-based modelling in predictive maintenance",2019,323
+"backward","https://openalex.org/W3003895975","https://doi.org/10.1016/j.ymssp.2019.106612","Deep digital twins for detection, diagnostics and prognostics",2020,322
+"forward","https://openalex.org/W4387794318","https://doi.org/10.1016/j.jmsy.2023.10.010","The advance of digital twin for predictive maintenance: The role and function of machine learning",2023,315
+"backward","https://openalex.org/W3038821924","https://doi.org/10.1016/j.compstruc.2020.106282","Development of the simulation model for Digital Twin applications in historical masonry buildings: The integration between numerical and experimental reality",2020,311
+"backward","https://openalex.org/W4392662613","https://doi.org/10.1007/s10515-024-00426-z","Future of software development with generative AI",2024,303
+"backward","https://openalex.org/W3040099731","https://doi.org/10.3390/s20133738","LSTM-Based VAE-GAN for Time-Series Anomaly Detection",2020,298
+"backward","https://openalex.org/W4403371192","https://doi.org/10.1007/s44212-024-00060-w","Leveraging generative AI for urban digital twins: a scoping review on the autonomous generation of urban data, scenarios, designs, and 3D city models for smart city advancement",2024,291
+"backward","https://openalex.org/W3202494336","https://doi.org/10.1016/j.apenergy.2021.117925","Condition monitoring and anomaly detection of wind turbine based on cascaded and bidirectional deep learning networks",2021,290
+"backward","https://openalex.org/W3108350378","https://doi.org/10.1016/j.asoc.2020.106919","Clustering-based anomaly detection in multivariate time series data",2020,287
+"backward","https://openalex.org/W3003495899","https://doi.org/10.1016/j.oceaneng.2020.106936","Data mining approach to shipping route characterization and anomaly detection based on AIS data",2020,284
+"backward","https://openalex.org/W3012082538","https://doi.org/10.1109/atit49449.2019.9030505","Unsupervised Anomaly Detection in Time Series Using LSTM-Based Autoencoders",2019,265
+"backward","https://openalex.org/W3158797746","https://doi.org/10.1016/j.jclepro.2021.127278","Digital twins-based remote semi-physical commissioning of flow-type smart manufacturing systems",2021,255
+"backward","https://openalex.org/W4400507813","https://doi.org/10.1007/s10462-024-10805-3","A review of digital twins and their application in cybersecurity based on artificial intelligence",2024,252
+"backward","https://openalex.org/W2962765321","https://doi.org/10.1109/tpami.2018.2872043","On the Effectiveness of Least Squares Generative Adversarial Networks",2018,252
+"backward","https://openalex.org/W3039318158","https://doi.org/10.3390/app10134482","A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",2020,248
+"backward","https://openalex.org/W2804522644","https://doi.org/10.1016/j.neucom.2018.05.017","Anomaly detection and predictive maintenance for photovoltaic systems",2018,246
+"backward","https://openalex.org/W3097525958","https://doi.org/10.1109/jproc.2020.3032444","A Methodology for Digital Twin Modeling and Deployment for Industry 4.0",2020,245
+"backward","https://openalex.org/W4392742210","https://doi.org/10.1016/j.knosys.2024.111641","Inverse physics–informed neural networks for digital twin–based bearing fault diagnosis under imbalanced samples",2024,245
+"backward","https://openalex.org/W3172890132","https://doi.org/10.1109/jiot.2021.3086961","Digital-Twin-Assisted Task Offloading Based on Edge Collaboration in the Digital Twin Edge Network",2021,243
+"backward","https://openalex.org/W2803857222","https://doi.org/10.1145/3198458.3198464","Towards Security-Aware Virtual Environments for Digital Twins",2018,233
+"backward","https://openalex.org/W2786743105","https://doi.org/10.1109/icodse.2017.8285847","Anomaly detection using random forest: A performance revisited",2017,228
+"backward","https://openalex.org/W2931668334","https://doi.org/10.1080/0951192x.2019.1599439","Design and implementation of a digital twin application for a connected micro smart factory",2019,226
+"backward","https://openalex.org/W3138191843","https://doi.org/10.1145/3517189","Blockchain-Based Digital Twins: Research Trends, Issues, and Future Challenges",2022,224
+"backward","https://openalex.org/W4285260612","https://doi.org/10.1109/tii.2022.3183465","Optimizing Federated Learning With Deep Reinforcement Learning for Digital Twin Empowered Industrial IoT",2022,224
+"backward","https://openalex.org/W3134116407","https://doi.org/10.1016/j.jmsy.2021.02.010","Digital Twin-driven online anomaly detection for an automation system based on edge intelligence",2021,223
+"backward","https://openalex.org/W2978834409","https://doi.org/10.1109/access.2019.2944689","A GAN-Based Anomaly Detection Approach for Imbalanced Industrial Time Series",2019,223
+"backward","https://openalex.org/W3082435965","https://doi.org/10.1109/tii.2020.3019788","Real-World Anomaly Detection by Using Digital Twin Systems and Weakly Supervised Learning",2020,219
+"backward","https://openalex.org/W3168786970","https://doi.org/10.1109/tii.2021.3089340","Data-Model Combined Driven Digital Twin of Life-Cycle Rolling Bearing",2021,217
+"backward","https://openalex.org/W3043970225","https://doi.org/10.1109/tim.2020.3009343","A Novel Method for Imbalanced Fault Diagnosis of Rotating Machinery Based on Generative Adversarial Networks",2020,215
+"backward","https://openalex.org/W4296225832","https://doi.org/10.1016/j.ymssp.2022.109772","Deep convolutional generative adversarial network with semi-supervised learning enabled physics elucidation for extended gear fault diagnosis under data limitations",2022,211
+"backward","https://openalex.org/W4400933825","https://doi.org/10.1109/jiot.2024.3421918","Generative-AI-Driven Human Digital Twin in IoT Healthcare: A Comprehensive Survey",2024,208
+"backward","https://openalex.org/W4295046679","https://doi.org/10.1109/jbhi.2022.3205506","Digital Twins in Healthcare: An Architectural Proposal and Its Application in a Social Distancing Case Study",2022,203
+"backward","https://openalex.org/W2736937187","https://doi.org/10.1109/cscloud.2017.39","Network Anomaly Detection with Stochastically Improved Autoencoder Based Models",2017,202
+"backward","https://openalex.org/W3205330927","https://doi.org/10.1016/j.compind.2021.103508","Autonomous, context-aware, adaptive Digital Twins—State of the art and roadmap",2021,198
+"backward","https://openalex.org/W3215011116","https://doi.org/10.1109/ms.2021.3130755","Conceptualizing Digital Twins",2021,196
+"backward","https://openalex.org/W2904307031","https://doi.org/10.1007/978-3-030-01614-2_19","Digital Twin Requirements in the Context of Industry 4.0",2018,193
+"backward","https://openalex.org/W3088584775","https://doi.org/10.3390/fi12100163","Digital Twin Conceptual Model within the Context of Internet of Things",2020,192
+"backward","https://openalex.org/W4401387030","https://doi.org/10.1109/mwc.002.2300564","Wireless Network Digital Twin for 6G: Generative AI as a Key Enabler",2024,189
+"backward","https://openalex.org/W4226158669","https://doi.org/10.1109/tii.2022.3164087","Improved LSTM-Based Time-Series Anomaly Detection in Rail Transit Operation Environments",2022,188
+"backward","https://openalex.org/W2924453407","https://doi.org/10.1007/s00170-019-03557-w","A deep learning approach for anomaly detection based on SAE and LSTM in mechanical equipment",2019,188
+"backward","https://openalex.org/W3196025567","https://doi.org/10.1016/j.jii.2021.100272","Digital twin for oil pipeline risk estimation using prognostic and machine learning techniques",2021,175
+"backward","https://openalex.org/W3034986516","https://doi.org/10.3390/s20123336","Anomaly Detection Neural Network with Dual Auto-Encoders GAN and Its Industrial Inspection Applications",2020,175
+"backward","https://openalex.org/W2944299032","https://doi.org/10.1109/is.2018.8710526","A Digital Twin-based Privacy Enhancement Mechanism for the Automotive Industry",2018,174
+"backward","https://openalex.org/W4393864584","https://doi.org/10.1109/access.2024.3384272","A Comprehensive Survey on Revolutionizing Connectivity Through Artificial Intelligence-Enabled Digital Twin Network in 6G",2024,169
+"backward","https://openalex.org/W4391539445","https://doi.org/10.1016/j.ress.2024.109991","Digital twin-driven graph domain adaptation neural network for remaining useful life prediction of rolling bearing",2024,166
+"backward","https://openalex.org/W2754282219","https://doi.org/10.1016/j.promfg.2017.07.182","Benchmarking of Tools for User Experience Analysis in Industry 4.0",2017,165
+"backward","https://openalex.org/W4385483372","https://doi.org/10.3390/su151511910","RETRACTED: Digital Twin Smart Cities for Disaster Risk Management: A Review of Evolving Concepts",2023,163
+"backward","https://openalex.org/W2967522383","https://doi.org/10.1016/j.enbuild.2019.07.015","Coupled simulation of thermally active building systems to support a digital twin",2019,163
+"backward","https://openalex.org/W4285038630","https://doi.org/10.1007/s00170-022-09632-z","Industry application of digital twin: from concept to implementation",2022,163
+"backward","https://openalex.org/W3040197085","https://doi.org/10.1016/j.icte.2020.06.003","Unsupervised log message anomaly detection",2020,161
+"backward","https://openalex.org/W4400142645","https://doi.org/10.1145/3643834.3660720","Generative AI in User Experience Design and Research: How Do UX Practitioners, Teams, and Companies Use GenAI in Industry?",2024,156
+"backward","https://openalex.org/W4388154006","https://doi.org/10.2139/ssrn.4598258","Role of ChatGPT and Similar Generative Artificial Intelligence (AI) in Construction Industry",2023,155
+"backward","https://openalex.org/W4285171351","https://doi.org/10.1109/access.2022.3172964","Architecting Digital Twins",2022,152
+"forward","https://openalex.org/W4406322433","https://doi.org/10.1016/j.aei.2025.103123","Prediction of bearing remaining useful life based on a two-stage updated digital twin",2025,152
+"backward","https://openalex.org/W3098806383","https://doi.org/10.1109/mnet.011.2000388","Toward Intelligent Cooperation of UAV Swarms: When Machine Learning Meets Digital Twin",2020,151
+"backward","https://openalex.org/W4324383798","https://doi.org/10.3390/w15061129","Smart Water Grids and Digital Twin for the Management of System Efficiency in Water Distribution Networks",2023,149
+"backward","https://openalex.org/W3007048760","https://doi.org/10.1109/tii.2020.2976752","Fault-Attention Generative Probabilistic Adversarial Autoencoder for Machine Anomaly Detection",2020,146
+"backward","https://openalex.org/W4390357426","https://doi.org/10.1109/access.2023.3347989","Physics-Informed Machine Learning for Data Anomaly Detection, Classification, Localization, and Mitigation: A Review, Challenges, and Path Forward",2023,146
+"backward","https://openalex.org/W3165946426","https://doi.org/10.1109/icst49551.2021.00031","Digital Twin-based Anomaly Detection in Cyber-physical Systems",2021,145
+"backward","https://openalex.org/W2995759464","https://doi.org/10.1016/j.rcim.2019.101917","Digital twin-enabled Graduation Intelligent Manufacturing System for fixed-position assembly islands",2019,144
+"backward","https://openalex.org/W4393284236","https://doi.org/10.1109/access.2024.3415470","Generation of Asset Administration Shell With Large Language Model Agents: Toward Semantic Interoperability in Digital Twins in the Context of Industry 4.0",2024,143
+"backward","https://openalex.org/W4393909832","https://doi.org/10.1016/j.aei.2024.102513","Faulty rolling bearing digital twin model and its application in fault diagnosis with imbalanced samples",2024,143
+"backward","https://openalex.org/W4312795736","https://doi.org/10.1109/tii.2022.3227655","Federated Reinforcement Learning-Based Resource Allocation for D2D-Aided Digital Twin Edge Networks in 6G Industrial IoT",2022,142
+"forward","https://openalex.org/W4396601974","https://doi.org/10.1016/j.technovation.2024.103025","How will the digital twin shape the future of industry 5.0?",2024,142
+"backward","https://openalex.org/W2914718410","https://doi.org/10.1109/mc.2018.2876181","Cyber-Physical Systems and Digital Twins in the Industrial Internet of Things [Cyber-Physical Systems]",2018,138
+"backward","https://openalex.org/W3048576163","https://doi.org/10.1016/j.future.2020.08.010","A framework for anomaly detection and classification in Multiple IoT scenarios",2020,138
+"backward","https://openalex.org/W4221122187","https://doi.org/10.3390/app12062928","Options for and Challenges of Employing Digital Twins in Construction Management",2022,137
+"backward","https://openalex.org/W4392612897","https://doi.org/10.1016/j.jmsy.2024.02.015","Empowering digital twins with large language models for global temporal feature learning",2024,131
+"backward","https://openalex.org/W4206714203","https://doi.org/10.1016/b978-0-12-823657-4.00010-5","Digital twins in industry 4.0",2022,128
+"forward","https://openalex.org/W4398787743","https://doi.org/10.1109/access.2024.3404778","Securing the IoT Cyber Environment: Enhancing Intrusion Anomaly Detection With Vision Transformers",2024,128
+"backward","https://openalex.org/W4286637497","https://doi.org/10.1016/j.cja.2022.07.021","Digital twin model of gas turbine and its application in warning of performance fault",2022,127
+"forward","https://openalex.org/W4391169003","https://doi.org/10.3390/systems12020038","A Deep-Reinforcement-Learning-Based Digital Twin for Manufacturing Process Optimization",2024,126
+"backward","https://openalex.org/W2945655544",NA,"Transfer representation-learning for anomaly detection",2016,125
+"backward","https://openalex.org/W3035411635","https://doi.org/10.1080/0951192x.2020.1775297","A digital twin-driven approach towards smart manufacturing: reduced energy consumption for a robotic cell",2020,121
+"backward","https://openalex.org/W2889291793","https://doi.org/10.1115/gt2018-76414","Fleet Monitoring and Diagnostics Framework Based on Digital Twin of Aero-Engines",2018,121
+"backward","https://openalex.org/W3018145837","https://doi.org/10.1109/bigcomp48618.2020.00-97","GAN-Based Anomaly Detection and Localization of Multivariate Time Series Data for Power Plant",2020,119
+"forward","https://openalex.org/W4405832412","https://doi.org/10.3390/su17010129","Towards Human-Centric Manufacturing: Exploring the Role of Human Digital Twins in Industry 5.0",2024,119
+"forward","https://openalex.org/W4409623184","https://doi.org/10.1016/j.ymssp.2025.112770","Digital twin-inspired methods for rotating machinery intelligent fault diagnosis and remaining useful life prediction: A state-of-the-art review and future challenges",2025,116
+"backward","https://openalex.org/W3182922243","https://doi.org/10.3390/s21144656","Automation Pyramid as Constructor for a Complete Digital Twin, Case Study: A Didactic Manufacturing System",2021,115
+"backward","https://openalex.org/W3194895745","https://doi.org/10.3390/app11167733","Fault Diagnosis of Intelligent Production Line Based on Digital Twin and Improved Random Forest",2021,115
+"backward","https://openalex.org/W4383031976","https://doi.org/10.1016/j.cirpj.2023.06.011","A review of unit level digital twin applications in the manufacturing industry",2023,115
+"forward","https://openalex.org/W4399939089","https://doi.org/10.1109/jiot.2024.3416733","Machine and Deep Learning for Digital Twin Networks: A Survey",2024,112
+"backward","https://openalex.org/W3047093065","https://doi.org/10.3390/sym12081307","A Digital Twin-Based Approach for the Fault Diagnosis and Health Monitoring of a Complex Satellite System",2020,111
+"backward","https://openalex.org/W3208111191","https://doi.org/10.3390/app11167376","Adaptable and Explainable Predictive Maintenance: Semi-Supervised Deep Learning for Anomaly Detection and Diagnosis in Press Machine Data",2021,110
+"backward","https://openalex.org/W4386883058","https://doi.org/10.1109/jiot.2023.3317629","YOLO-Based Semantic Communication With Generative AI-Aided Resource Allocation for Digital Twins Construction",2023,108
+"backward","https://openalex.org/W3194976308","https://doi.org/10.1098/rsta.2020.0369","Digital twins as run-time predictive models for the resilience of cyber-physical systems: a conceptual framework",2021,108
+"forward","https://openalex.org/W4392309208","https://doi.org/10.1109/access.2024.3371902","Digital Twins for Condition and Fleet Monitoring of Aircraft: Toward More-Intelligent Electrified Aviation Systems",2024,108
+"backward","https://openalex.org/W3209845259","https://doi.org/10.1109/tase.2021.3118635","Augmented Time Regularized Generative Adversarial Network (ATR-GAN) for Data Augmentation in Online Process Anomaly Detection",2021,107
+"backward","https://openalex.org/W3047704379","https://doi.org/10.1016/j.optlaseng.2020.106324","Semi-supervised anomaly detection with dual prototypes autoencoder for industrial surface inspection",2020,107
+"backward","https://openalex.org/W3216495356","https://doi.org/10.1016/j.ress.2021.108222","Towards a digital twin approach for vessel-specific fatigue damage monitoring and prognosis",2021,106
+"forward","https://openalex.org/W4406038442","https://doi.org/10.1080/0305215x.2024.2434201","An optimization-centric review on integrating artificial intelligence and digital twin technologies in manufacturing",2025,106
+"backward","https://openalex.org/W3157961865","https://doi.org/10.1016/j.procir.2021.03.078","Advancing digital twin implementation: a toolbox for modelling and simulation",2021,105
+"backward","https://openalex.org/W4210280191","https://doi.org/10.1016/j.measurement.2022.110826","Fault diagnosis of rotating machinery based on combination of Wasserstein generative adversarial networks and long short term memory fully convolutional network",2022,104
+"backward","https://openalex.org/W4212871542","https://doi.org/10.1093/jcde/qwab067","Past, present, and future research of digital twin for smart manufacturing",2021,104
+"backward","https://openalex.org/W4360852128","https://doi.org/10.1016/j.est.2023.107203","Digital twin-long short-term memory (LSTM) neural network based real-time temperature prediction and degradation model analysis for lithium-ion battery",2023,103
+"forward","https://openalex.org/W4399127402","https://doi.org/10.1080/00207543.2024.2357741","Verification and validation of digital twins: a systematic literature review for manufacturing applications",2024,103
+"backward","https://openalex.org/W4391901199","https://doi.org/10.48550/arxiv.2402.09939","Generative AI in the Construction Industry: A State-of-the-art Analysis",2024,101
+"backward","https://openalex.org/W3043766109","https://doi.org/10.1016/j.ijepes.2020.106233","Gearbox oil temperature anomaly detection for wind turbine based on sparse Bayesian probability estimation",2020,101
+"backward","https://openalex.org/W4389203277","https://doi.org/10.3390/su152316436","Delving into the Digital Twin Developments and Applications in the Construction Industry: A PRISMA Approach",2023,100
+"backward","https://openalex.org/W4392446227","https://doi.org/10.1016/j.jmapro.2024.03.001","Wire arc additive manufacturing: A review on digital twinning and visualization process",2024,99
+"backward","https://openalex.org/W4323111066","https://doi.org/10.1016/j.ymssp.2023.110255","A novel digital twin model for dynamical updating and real-time mapping of local defect extension in rolling bearings",2023,98
+"backward","https://openalex.org/W4390716021","https://doi.org/10.1016/j.engappai.2024.107848","A digital twin-driven approach for partial domain fault diagnosis of rotating machinery",2024,97
+"backward","https://openalex.org/W4213286134","https://doi.org/10.1016/j.renene.2022.02.061","Anomaly detection and condition monitoring of wind turbine gearbox based on LSTM-FS and transfer learning",2022,97
+"backward","https://openalex.org/W4367674156","https://doi.org/10.1115/1.4062455","Exploring the Intersection of Metaverse, Digital Twins, and Artificial Intelligence in Training and Maintenance",2023,96
+"backward","https://openalex.org/W4206397888","https://doi.org/10.1016/j.cose.2021.102600","An efficient network behavior anomaly detection using a hybrid DBN-LSTM network",2022,96
+"forward","https://openalex.org/W4367316620","https://doi.org/10.3390/electronics12092025","Digital Twins in the Marine Industry",2023,95
+"backward","https://openalex.org/W4391425705","https://doi.org/10.1016/j.procir.2023.09.225","Digital Twins in Industry 4.0 – Opportunities and challenges related to Cyber Security",2024,93
+"forward","https://openalex.org/W4385490465","https://doi.org/10.3390/machines11080796","Building a Digital Twin Powered Intelligent Predictive Maintenance System for Industrial AC Machines",2023,93
+"backward","https://openalex.org/W4361757286","https://doi.org/10.1109/tvt.2023.3262261","FlexEdge: Digital Twin-Enabled Task Offloading for UAV-Aided Vehicular Edge Computing",2023,92
+"backward","https://openalex.org/W3197851632","https://doi.org/10.3390/su131810057","An Ensemble of Prediction and Learning Mechanism for Improving Accuracy of Anomaly Detection in Network Intrusion Environments",2021,88
+"backward","https://openalex.org/W4324290859","https://doi.org/10.1109/twc.2023.3254158","Data Synchronization in Vehicular Digital Twin Network: A Game Theoretic Approach",2023,87
+"backward","https://openalex.org/W4200225890","https://doi.org/10.1109/models-c53483.2021.00032","Process Prediction with Digital Twins",2021,86
+"backward","https://openalex.org/W162028236","https://doi.org/10.1137/1.9781611972795.9","Proximity-Based Anomaly Detection using Sparse Structure Learning",2009,86
+"forward","https://openalex.org/W4402260192","https://doi.org/10.1093/jcde/qwae075","Review of imbalanced fault diagnosis technology based on generative adversarial networks",2024,86
+"forward","https://openalex.org/W4408636813","https://doi.org/10.20517/ir.2025.11","Digital twins to embodied artificial intelligence: review and perspective",2025,86
+"forward","https://openalex.org/W4404860533","https://doi.org/10.1016/j.aei.2024.102963","A state of the art in digital twin for intelligent fault diagnosis",2024,86
+"backward","https://openalex.org/W4391695404","https://doi.org/10.51483/ijaiml.4.1.2024.22-47","Potential Role and Challenges of ChatGPT and Similar Generative Artificial Intelligence in Architectural Engineering",2024,85
+"backward","https://openalex.org/W4293660849","https://doi.org/10.3390/s22176444","UAV and IoT-Based Systems for the Monitoring of Industrial Facilities Using Digital Twins: Methodology, Reliability Models, and Application",2022,85
+"backward","https://openalex.org/W4297846741","https://doi.org/10.1016/j.jmsy.2022.09.006","A consistency evaluation method for digital twin models",2022,85
+"forward","https://openalex.org/W4394744622","https://doi.org/10.1109/jrfid.2024.3387996","Digital Twin Models: Functions, Challenges, and Industry Applications",2024,84
+"backward","https://openalex.org/W4402825656","https://doi.org/10.3390/math12192979","Digital Twin Framework for Aircraft Lifecycle Management Based on Data-Driven Models",2024,82
+"forward","https://openalex.org/W4403192751","https://doi.org/10.3390/s24196457","Tools, Technologies and Frameworks for Digital Twins in the Oil and Gas Industry: An In-Depth Analysis",2024,80
+"forward","https://openalex.org/W7117105081","https://doi.org/10.3390/s26010124","AI-Driven Digital Twins for Manufacturing: A Review Across Hierarchical Manufacturing System Levels",2025,78
+"backward","https://openalex.org/W4367843921","https://doi.org/10.1007/s44196-023-00241-6","An Efficient Fault Diagnosis Framework for Digital Twins Using Optimized Machine Learning Models in Smart Industrial Control Systems",2023,76
+"backward","https://openalex.org/W2932448337","https://doi.org/10.1145/3302505.3310085","QUILT: quality inference from living digital twins in IoT-enabled manufacturing systems",2019,76
+"backward","https://openalex.org/W4319037055","https://doi.org/10.1145/3582571","Digital Twin-based Anomaly Detection with Curriculum Learning in Cyber-physical Systems",2023,75
+"backward","https://openalex.org/W4392916642","https://doi.org/10.3390/fi16030100","Application Scenarios of Digital Twins for Smart Crop Farming through Cloud–Fog–Edge Infrastructure",2024,75
+"forward","https://openalex.org/W4408069613","https://doi.org/10.1016/j.engappai.2025.110410","Fault diagnosis method for imbalanced data based on adaptive diffusion models and generative adversarial networks",2025,75
+"backward","https://openalex.org/W2998460634","https://doi.org/10.1109/phm-qingdao46334.2019.8942842","A Novel LSTM-GAN Algorithm for Time Series Anomaly Detection",2019,74
+"backward","https://openalex.org/W2974691012","https://doi.org/10.1109/coase.2019.8843166","A Digital Twin Framework for Performance Monitoring and Anomaly Detection in Fused Deposition Modeling",2019,73
+"backward","https://openalex.org/W3022903720","https://doi.org/10.1007/s40684-020-00227-1","Operation Procedures of a Work-Center-Level Digital Twin for Sustainable and Smart Manufacturing",2020,73
+"forward","https://openalex.org/W4321608024","https://doi.org/10.1109/tii.2023.3248110","Novel Ramanujan Digital Twin for Motor Periodic Fault Monitoring and Detection",2023,73
+"forward","https://openalex.org/W4399035779","https://doi.org/10.1016/j.eswa.2024.124341","Generative adversarial networks for prognostic and health management of industrial systems: A review",2024,73
+"backward","https://openalex.org/W4393990833","https://doi.org/10.1002/spy2.396","Systematic literature review: Digital twins' role in enhancing security for Industry 4.0 applications",2024,72
+"backward","https://openalex.org/W4402389238","https://doi.org/10.1109/jiot.2024.3455089","AI-Enhanced Digital Twin Framework for Cyber-Resilient 6G Internet of Vehicles Networks",2024,72
+"backward","https://openalex.org/W4378084601","https://doi.org/10.3390/s23104977","Educational Case Studies: Creating a Digital Twin of the Production Line in TIA Portal, Unity, and Game4Automation Framework",2023,71
+"forward","https://openalex.org/W4399800538","https://doi.org/10.1109/tase.2024.3410703","A Digital Twin Driven Human-Centric Ecosystem for Industry 5.0",2024,71
+"backward","https://openalex.org/W2977929929","https://doi.org/10.1109/tii.2019.2945366","A Composite Anomaly Detection System for Data-Driven Power Plant Condition Monitoring",2019,70
+"backward","https://openalex.org/W4288388750","https://doi.org/10.1109/spawc51304.2022.9833928","Edge Continual Learning for Dynamic Digital Twins over Wireless Networks",2022,70
+"backward","https://openalex.org/W2983061356","https://doi.org/10.1016/j.ifacol.2019.10.016","A Digital Twin Proof of Concept to Support Machine Prognostics with Low Availability of Run-To-Failure Data",2019,70
+"backward","https://openalex.org/W2836505313","https://doi.org/10.1016/j.promfg.2018.06.041","Intelligent control of an assembly station by integration of a digital twin for employees into the decentralized control system",2018,69
+"backward","https://openalex.org/W4404876711","https://doi.org/10.1016/j.imavis.2024.105347","Generative AI in the context of assistive technologies: Trends, limitations and future directions",2024,68
+"backward","https://openalex.org/W4367054860","https://doi.org/10.3390/electronics12091999","Robotic Cell Reliability Optimization Based on Digital Twin and Predictive Maintenance",2023,66
+"backward","https://openalex.org/W4309470594","https://doi.org/10.1016/j.rcim.2022.102489","A bio-inspired LIDA cognitive-based Digital Twin architecture for unmanned maintenance of machine tools",2022,66
+"forward","https://openalex.org/W4406610599","https://doi.org/10.1109/access.2025.3531947","Network Digital Twin Toward Networking, Telecommunications, and Traffic Engineering: A Survey",2025,66
+"forward","https://openalex.org/W4399942378","https://doi.org/10.1016/j.eswa.2024.124511","Generative artificial intelligence and data augmentation for prognostic and health management: Taxonomy, progress, and prospects",2024,64
+"forward","https://openalex.org/W4415660291","https://doi.org/10.1007/s10462-025-11401-9","Deep learning for multivariate time series anomaly detection: an evaluation of reconstruction-based methods",2025,64
+"forward","https://openalex.org/W4402075532","https://doi.org/10.1016/j.compind.2024.104155","A digital twin system for centrifugal pump fault diagnosis driven by transfer learning based on graph convolutional neural networks",2024,63
+"backward","https://openalex.org/W4315700881","https://doi.org/10.3390/en16020861","Hybrid-Model-Based Digital Twin of the Drivetrain of a Wind Turbine and Its Application for Failure Synthetic Data Generation",2023,62
+"backward","https://openalex.org/W4405907069","https://doi.org/10.1109/mnet.2024.3524474","When Digital Twin Meets Generative AI: Intelligent Closed-Loop Network Management",2024,62
+"backward","https://openalex.org/W4321608472","https://doi.org/10.1109/jiot.2023.3244424","Digital Twin Placement for Minimum Application Request Delay With Data Age Targets",2023,62
+"backward","https://openalex.org/W3120894871","https://doi.org/10.1109/mc.2020.3032148","Digital Twins: Universal Interoperability for the Digital Age",2021,61
+"backward","https://openalex.org/W4391310654","https://doi.org/10.1016/j.iot.2024.101094","Digital Twin Learning Ecosystem: A cyber–physical framework to integrate human-machine knowledge in traditional manufacturing",2024,61
+"backward","https://openalex.org/W2953213203","https://doi.org/10.1109/mscpes.2019.8738792","A Digital Twin for Cyber-Physical Energy Systems",2019,60
+"backward","https://openalex.org/W4400111243","https://doi.org/10.1109/mnet.2024.3420702","Generative AI-Driven Digital Twin for Mobile Networks",2024,59
+"backward","https://openalex.org/W3151021969","https://doi.org/10.1145/3450267.3450533","An anomaly detection framework for digital twin driven cyber-physical systems",2021,58
+"forward","https://openalex.org/W4401501126","https://doi.org/10.1007/s10676-024-09787-1","Human digital twins unlocking Society 5.0? Approaches, emerging risks and disruptions",2024,58
+"backward","https://openalex.org/W4295982019","https://doi.org/10.1016/j.compind.2022.103767","A collaborative network of digital twins for anomaly detection applications of complex systems. Snitch Digital Twin concept",2022,57
+"backward","https://openalex.org/W4385568125","https://doi.org/10.1145/3580305.3599534","TWIN: Personalized Clinical Trial Digital Twin Generation",2023,57
+"forward","https://openalex.org/W4413472111","https://doi.org/10.1109/access.2025.3601615","Technologies, Applications, and Challenges of Digital Twin Across Industries: A Systematic Review of the State-of-the-Art Literature",2025,57
+"backward","https://openalex.org/W2018051397","https://doi.org/10.1109/wosar.2011.18","Software Rejuvenation in Eucalyptus Cloud Computing Infrastructure: A Method Based on Time Series Forecasting and Multiple Thresholds",2011,55
+"backward","https://openalex.org/W4387740978","https://doi.org/10.31219/osf.io/npm3d","Multidisciplinary collaboration: key players in successful implementation of ChatGPT and similar generative artificial intelligence in manufacturing, finance, retail, transportation, and construction industry",2023,54
+"backward","https://openalex.org/W4280598054","https://doi.org/10.3390/s22197118","AI Based Digital Twin Model for Cattle Caring",2022,54
+"backward","https://openalex.org/W3101145469","https://doi.org/10.36001/phmconf.2020.v12i1.1294","Domain Adaptation Digital Twin for Rolling Element Bearing Prognostics",2020,54
+"backward","https://openalex.org/W4411578217","https://doi.org/10.3390/jmmp9070211","Review of Applications of Digital Twins and Industry 4.0 for Machining",2025,53
+"backward","https://openalex.org/W2075714119","https://doi.org/10.1109/tii.2014.2332116","Anomaly Detection of Light-Emitting Diodes Using the Similarity-Based Metric Test",2014,53
+"backward","https://openalex.org/W3025694264","https://doi.org/10.1007/s10845-020-01586-x","VREDI: virtual representation for a digital twin application in a work-center-level asset administration shell",2020,53
+"backward","https://openalex.org/W4414350755","https://doi.org/10.1080/27525783.2025.2555877","A new era for digital twins: progress and industry adoption",2025,51
+"backward","https://openalex.org/W4290791568","https://doi.org/10.1016/j.eswa.2022.118435","Evaluating time series encoding techniques for Predictive Maintenance",2022,50
+"forward","https://openalex.org/W4401633951","https://doi.org/10.1109/iotm.001.2400035","Generative Digital Twins: A Novel Approach in the IoT Edge-Cloud Continuum",2024,50
+"backward","https://openalex.org/W3004246420","https://doi.org/10.1109/icfpt47387.2019.00072","Real-Time Anomaly Detection for Flight Testing Using AutoEncoder and LSTM",2019,49
+"forward","https://openalex.org/W4400093273","https://doi.org/10.3390/s24134174","Development and Integration of a Digital Twin Model for a Real Hydroelectric Power Plant",2024,49
+"backward","https://openalex.org/W4405928197","https://doi.org/10.1109/ticps.2024.3524483","Sustainable Diffusion-Based Incentive Mechanism for Generative AI-Driven Digital Twins in Industrial Cyber-Physical Systems",2024,48
+"backward","https://openalex.org/W4408567138","https://doi.org/10.1016/j.comcom.2025.108144","A comprehensive survey of Network Digital Twin architecture, capabilities, challenges, and requirements for Edge–Cloud Continuum",2025,48
+"backward","https://openalex.org/W2757811711",NA,"Transfer Learning for Time Series Anomaly Detection",2017,48
+"forward","https://openalex.org/W4395673830","https://doi.org/10.35534/ism.2024.10007","Digital Twins Enabling Intelligent Manufacturing: From Methodology to Application",2024,48
+"backward","https://openalex.org/W4292830141","https://doi.org/10.23919/annsim55834.2022.9859489","Integration Of The Mape-K Loop In Digital Twins",2022,46
+"forward","https://openalex.org/W4413825097","https://doi.org/10.3390/iot6030048","A Two-Stage Hybrid Federated Learning Framework for Privacy-Preserving IoT Anomaly Detection and Classification",2025,46
+"forward","https://openalex.org/W4413840138","https://doi.org/10.1016/j.measurement.2025.118843","Digital twins assisted for fault diagnosis of rotating machinery: a review",2025,46
+"forward","https://openalex.org/W4403390163","https://doi.org/10.1109/tii.2024.3465600","Process Mining for Digital Twin Development of Industrial Cyber-Physical Systems",2024,45
+"forward","https://openalex.org/W4398236703","https://doi.org/10.3390/en17112503","A Digital Twin Framework for Simulating Distributed Energy Resources in Distribution Grids",2024,45
+"backward","https://openalex.org/W4384780698","https://doi.org/10.3390/app13148374","The Wind and Photovoltaic Power Forecasting Method Based on Digital Twins",2023,43
+"backward","https://openalex.org/W4403996473","https://doi.org/10.1007/s10845-024-02507-y","Frequency informed convolutional autoencoder for in situ anomaly detection in wire arc additive manufacturing",2024,43
+"backward","https://openalex.org/W2749621242","https://doi.org/10.1115/gt2017-63336","Engine Fleet-Management: The Use of Digital Twins From a MRO Perspective",2017,43
+"backward","https://openalex.org/W4387242317","https://doi.org/10.1016/j.engappai.2023.107203","Digital Twin for Continual Learning in Location Based Services",2023,43
+"forward","https://openalex.org/W4416431599","https://doi.org/10.1016/j.compind.2025.104398","A review of digital twins in smart industries: Concepts, milestones, trends, applications, opportunities and challenges",2025,43
+"forward","https://openalex.org/W4409641913","https://doi.org/10.1109/tim.2025.3562973","Establishing a Digital Twin Diagnostic Model Based on Cross-Device Transfer Learning",2025,43
+"forward","https://openalex.org/W4394590199","https://doi.org/10.1016/j.jpowsour.2024.234464","Driving sustainability - The role of digital twin in enhancing battery performance for electric vehicles",2024,43
+"backward","https://openalex.org/W4400976524","https://doi.org/10.1109/icca62789.2024.10591881","From Simulation to Prediction: Enhancing Digital Twins with Advanced Generative AI Technologies",2024,42
+"backward","https://openalex.org/W4286507547","https://doi.org/10.1109/6gnet54646.2022.9830363","Digital Twin-enabled 6G Aerial Edge Computing with Ultra-Reliable and Low-Latency Communications : (Invited Paper)",2022,42
+"backward","https://openalex.org/W4409848811","https://doi.org/10.32604/cmc.2025.061411","Digital Twins in the IIoT: Current Practices and Future Directions Toward Industry 5.0",2025,41
+"backward","https://openalex.org/W3215041564","https://doi.org/10.1016/j.procir.2021.11.116","A meta-model for modular composition of tailored human digital twins in production",2021,41
+"backward","https://openalex.org/W2947869719","https://doi.org/10.1109/tdsc.2019.2908366","MADneSs: A Multi-Layer Anomaly Detection Framework for Complex Dynamic Systems",2019,39
+"backward","https://openalex.org/W4385632391","https://doi.org/10.1007/s10489-023-04870-4","Enhanced generative adversarial networks for bearing imbalanced fault diagnosis of rotating machinery",2023,39
+"forward","https://openalex.org/W7103880615","https://doi.org/10.1016/j.engappai.2025.113017","Physics-informed auto-encoder based on digital twin for rolling bearing fault diagnosis under imbalanced sample conditions",2025,39
+"forward","https://openalex.org/W4389056393","https://doi.org/10.3390/fi15120377","Empowering Digital Twin for Future Networks with Graph Neural Networks: Overview, Enabling Technologies, Challenges, and Opportunities",2023,39
+"forward","https://openalex.org/W4399800769","https://doi.org/10.1109/access.2024.3416517","ETHICA: Designing Human Digital Twins—A Systematic Review and Proposed Methodology",2024,39
+"backward","https://openalex.org/W3203169923","https://doi.org/10.1109/dtpi52967.2021.9540116","Anomaly Detection in Digital Twin Model",2021,38
+"backward","https://openalex.org/W3207710923","https://doi.org/10.3390/app11199290","Anomaly Detection of the Brake Operating Unit on Metro Vehicles Using a One-Class LSTM Autoencoder",2021,38
+"forward","https://openalex.org/W4399558964","https://doi.org/10.1016/j.cie.2024.110292","Digital twin-driven discriminative graph learning networks for cross-domain bearing fault recognition",2024,38
+"forward","https://openalex.org/W4391956962","https://doi.org/10.3390/s24051360","Digital Twin of a Water Supply System Using the Asset Administration Shell",2024,38
+"forward","https://openalex.org/W4415518013","https://doi.org/10.1016/j.aei.2025.103997","Deep digital twin-powered large vision-language model for multi-scenario industrial fault diagnosis",2025,37
+"forward","https://openalex.org/W4408390904","https://doi.org/10.1016/j.aei.2025.103264","Industrial applications of digital twins: A systematic investigation based on bibliometric analysis",2025,37
+"backward","https://openalex.org/W4380992994","https://doi.org/10.3390/su15129625","Bus Bunching and Bus Bridging: What Can We Learn from Generative AI Tools like ChatGPT?",2023,36
+"forward","https://openalex.org/W4406806554","https://doi.org/10.54254/2755-2721/2025.20569","AI-Enhanced Digital Twins for Energy Efficiency and Carbon Footprint Reduction in Smart City Infrastructure",2025,36
+"forward","https://openalex.org/W4408707903","https://doi.org/10.1109/tii.2025.3540473","Generative AI-Empowered Digital Twin: A Comprehensive Survey With Taxonomy",2025,35
+"forward","https://openalex.org/W4385813982","https://doi.org/10.1016/j.cie.2023.109534","General purpose digital twin framework using digital shadow and distributed system concepts",2023,35
+"backward","https://openalex.org/W4390739847","https://doi.org/10.4108/ew.4825","Transforming the Energy Sector: Addressing Key Challenges through Generative AI, Digital Twins, AI, Data Science and Analysis",2024,34
+"backward","https://openalex.org/W4399592166","https://doi.org/10.1016/j.jmapro.2024.05.081","Modeling imaged welding process dynamic behaviors using Generative Adversarial Network (GAN) for a new foundation to monitor weld penetration using deep learning",2024,34
+"forward","https://openalex.org/W4408224330","https://doi.org/10.1016/j.neucom.2025.129914","Recent progress in digital twin-driven fault diagnosis of rotating machinery: A comprehensive review",2025,34
+"forward","https://openalex.org/W4404465043","https://doi.org/10.1016/j.ress.2024.110660","Lifting wavelet-informed hierarchical domain adaptation network: An interpretable digital twin-driven gearbox fault diagnosis method",2024,34
+"forward","https://openalex.org/W7118856947","https://doi.org/10.48550/arxiv.2601.01321","Digital Twin AI: Opportunities and Challenges from Large Language Models to World Models",2026,34
+"backward","https://openalex.org/W4395114352","https://doi.org/10.3390/su16093552","A Topic Modeling Approach to Determine Supply Chain Management Priorities Enabled by Digital Twin Technology",2024,33
+"backward","https://openalex.org/W4409307088","https://doi.org/10.1016/j.engappai.2025.110760","An enhanced generative adversarial network for longer vibration time data generation under variable operating conditions for imbalanced bearing fault diagnosis",2025,33
+"backward","https://openalex.org/W4385950258","https://doi.org/10.1080/00207543.2023.2246161","A multi-level modelling and fidelity evaluation method of digital twins for creating smart production equipment in Industry 4.0",2023,33
+"forward","https://openalex.org/W4404096315","https://doi.org/10.1088/1361-6501/ad8f52","Contrastive learning-enabled digital twin framework for fault diagnosis of rolling bearing",2024,33
+"forward","https://openalex.org/W4402333325","https://doi.org/10.1016/j.apm.2024.115683","Application of a surrogate model for condition monitoring of a digital twin gas turbine",2024,33
+"forward","https://openalex.org/W4297474423","https://doi.org/10.3390/machines10100861","Ontology-Driven Guidelines for Architecting Digital Twins in Factory Automation Applications",2022,33
+"backward","https://openalex.org/W4294619561","https://doi.org/10.1093/jcde/qwac086","Automatic generation of synthetic datasets from a city digital twin for use in the instance segmentation of building facades",2022,32
+"forward","https://openalex.org/W4413256513","https://doi.org/10.3390/app15158525","Personalization of AI-Based Digital Twins to Optimize Adaptation in Industrial Design and Manufacturing—Review",2025,31
+"backward","https://openalex.org/W4404351645","https://doi.org/10.48550/arxiv.2411.01299","PMI-DT: Leveraging Digital Twins and Machine Learning for Predictive Modeling and Inspection in Manufacturing",2024,30
+"forward","https://openalex.org/W4406518395","https://doi.org/10.1016/j.knosys.2025.112970","Control-flow anomaly detection by process mining-based feature extraction and dimensionality reduction",2025,30
+"forward","https://openalex.org/W4400492340","https://doi.org/10.3390/su16145864","Digital Twin Technology in the Gas Industry: A Comparative Simulation Study",2024,30
+"forward","https://openalex.org/W4324359491","https://doi.org/10.3390/app13063725","An Unsupervised Anomaly Detection Based on Self-Organizing Map for the Oil and Gas Sector",2023,30
+"forward","https://openalex.org/W4410614081","https://doi.org/10.1109/access.2025.3572563","Artificial Intelligence Techniques With Digital Twin for Fault Diagnosis in Interconnected Systems: A Review",2025,29
+"forward","https://openalex.org/W4409137537","https://doi.org/10.1088/1361-6501/adc8c3","Overview of digital twin-driven rotating machinery fault diagnosis: status and trends",2025,29
+"forward","https://openalex.org/W4409622379","https://doi.org/10.1016/j.autcon.2025.106212","Parallel simulation and prediction techniques for digital twins in urban underground spaces",2025,29
+"forward","https://openalex.org/W4402074935","https://doi.org/10.20944/preprints202408.2063.v2","Artificial Intelligence-Aided Digital Twin Design: A Systematic Review",2024,29
+"forward","https://openalex.org/W4387450512","https://doi.org/10.3390/electronics12194187","Digital Twins Temporal Dependencies-Based on Time Series Using Multivariate Long Short-Term Memory",2023,29
+"backward","https://openalex.org/W4403731244","https://doi.org/10.1007/s00170-024-14648-8","Utilising unsupervised machine learning and IoT for cost-effective anomaly detection in multi-layer wire arc additive manufacturing",2024,28
+"backward","https://openalex.org/W4213351796","https://doi.org/10.1109/tnsm.2022.3151249","Real-Time Analysis of Multiple Root Causes for Anomalies Assisted by Digital Twin in NFV Environment",2022,28
+"backward","https://openalex.org/W4385517008","https://doi.org/10.1109/tnsm.2023.3301522","UAV Base Station Network Transmission-Based Reverse Auction Mechanism for Digital Twin Utility Maximization",2023,28
+"forward","https://openalex.org/W7124835976","https://doi.org/10.1109/jiot.2026.3655343","Generative AI-Driven Digital Twin in the Manufacturing Internet of Things: A Comprehensive Survey",2026,28
+"forward","https://openalex.org/W4408148274","https://doi.org/10.1016/j.aei.2025.103218","Predicting the performance status of aero-engines using a spatio-temporal decoupled digital twin modeling method",2025,28
+"forward","https://openalex.org/W4412567290","https://doi.org/10.1109/access.2025.3591589","From Age of Information to Age of Digital Twin: A Review on Synchronization Metrics for IoT Networks",2025,27
+"backward","https://openalex.org/W4400411019","https://doi.org/10.1109/educon60312.2024.10578712","Does Industry 5.0 Need an Engineering Education 5.0? Exploring Potentials and Challenges in the Age of Generative AI",2024,26
+"backward","https://openalex.org/W3118904999","https://doi.org/10.1115/gt2020-14664","Gas Turbine Performance Digital Twin for Real-Time Embedded Systems",2020,26
+"forward","https://openalex.org/W4414209387","https://doi.org/10.1016/j.aquaeng.2025.102637","A review of generative AI in aquaculture: Applications, case studies and challenges for smart and sustainable farming",2025,26
+"forward","https://openalex.org/W4408253039","https://doi.org/10.1016/j.compind.2025.104273","Multi-similarity and gradient fusion digital twins for fault detection and diagnosis of rolling bearings",2025,26
+"backward","https://openalex.org/W3187043874","https://doi.org/10.3390/s21155009","Crack Size Identification for Bearings Using an Adaptive Digital Twin",2021,25
+"backward","https://openalex.org/W4402841375","https://doi.org/10.1088/1361-6501/ad7f76","Research on digital twin-assisted bearing fault diagnosis method based on virtual-real mapping",2024,25
+"forward","https://openalex.org/W4415407219","https://doi.org/10.1007/s00170-025-16667-5","Generative artificial intelligence in manufacturing: applications, case studies, and future directions for next-generation intelligent production systems",2025,25
+"forward","https://openalex.org/W4392412671","https://doi.org/10.1109/swc57546.2023.10449161","A Cyber Digital Twin Framework to Support Cyber-Physical Systems Security",2023,25
+"forward","https://openalex.org/W4391113923","https://doi.org/10.1109/bigdata59044.2023.10386737","Digital Twin Space: The Integration of Digital Twins and Data Spaces",2023,25
+"forward","https://openalex.org/W4415002930","https://doi.org/10.1109/access.2025.3619776","A Comprehensive Survey on Advanced Data Science Platforms for Cyber-Physical Systems, Digital Twins, and Robotics",2025,25
+"forward","https://openalex.org/W7133316366","https://doi.org/10.1109/tnsm.2026.3670040","A UAV-Aided Digital Twin Framework for IoT Networks With High Accuracy and Synchronization",2026,25
+"forward","https://openalex.org/W4390893536","https://doi.org/10.1002/spe.3311","Model‐based digital twins of medicine dispensers for healthcare IoT applications",2024,24
+"forward","https://openalex.org/W4416389254","https://doi.org/10.3390/en18226048","Digital Twin-Driven Cybersecurity for 5G/6G-Enabled Electric Vehicle Charging Infrastructure: A Review",2025,24
+"forward","https://openalex.org/W4408104028","https://doi.org/10.1016/j.measurement.2025.117097","AutoML for multi-class anomaly compensation of sensor drift",2025,24
+"forward","https://openalex.org/W7126228714","https://doi.org/10.3389/fbael.2026.1764210","Digital twin technologies for battery systems: advancements, applications, and future directions",2026,24
+"backward","https://openalex.org/W4391538693","https://doi.org/10.1007/s10845-023-02315-w","Digital twin-driven real-time suppression of delamination damage in CFRP drilling",2024,23
+"forward","https://openalex.org/W4415722559","https://doi.org/10.3390/s25216650","Development of an Advanced Multi-Layer Digital Twin Conceptual Framework for Underground Mining",2025,23
+"backward","https://openalex.org/W4393056658","https://doi.org/10.1109/percom59722.2024.10494430","Co-zyBench: Using Co-Simulation and Digital Twins to Benchmark Thermal Comfort Provision in Smart Buildings",2024,22
+"backward","https://openalex.org/W4321843686","https://doi.org/10.1109/icsec56337.2022.10049355","Securing Networks of IoT Devices With Digital Twins and Automated Adversary Emulation",2022,22
+"backward","https://openalex.org/W3197520482","https://doi.org/10.1007/978-3-030-86507-8_7","Enabling a Zero Trust Architecture in Smart Grids Through a Digital Twin",2021,22
+"backward","https://openalex.org/W4367625736","https://doi.org/10.3390/fi15050169","Benchmarking Change Detector Algorithms from Different Concept Drift Perspectives",2023,22
+"backward","https://openalex.org/W4315629591","https://doi.org/10.1109/globecom48099.2022.10000964","Age-of-Information-Aware Digital Twin Assisted Resource Management for Distributed Energy Scheduling",2022,22
+"forward","https://openalex.org/W7151487234","https://doi.org/10.1007/s10462-026-11545-2","Generative AI and LLM applications in renewable energy and smart grids: a systematic review for the sustainable energy transition",2026,22
+"forward","https://openalex.org/W4415198759","https://doi.org/10.1016/j.jii.2025.100969","Enabling human–CPS cognitive interoperability: Cognitive architectures as technologies for human-like cognitive digital twins",2025,22
+"backward","https://openalex.org/W4396598325","https://doi.org/10.1109/iotm.001.2300261","Traceability and Performance Optimization: Application of Generative AI, Digital Twin, and DRL in the Recycling Process of WEEE",2024,21
+"backward","https://openalex.org/W4400806512","https://doi.org/10.3390/network4030013","Enhancing Resilience in Digital Twins: ASCON-Based Security Solutions for Industry 4.0",2024,21
+"forward","https://openalex.org/W4388802101","https://doi.org/10.1016/j.iot.2023.100993","A Process Mining-based unsupervised Anomaly Detection technique for the Industrial Internet of Things",2023,21
+"forward","https://openalex.org/W4385483027","https://doi.org/10.1016/j.future.2023.07.034","Energy consumption auditing based on a generative adversarial network for anomaly detection of robotic manipulators",2023,21
+"backward","https://openalex.org/W4323240808","https://doi.org/10.5220/0011714500003405","Security Aspects of Digital Twins in IoT",2023,20
+"forward","https://openalex.org/W4415071350","https://doi.org/10.1016/j.dajour.2025.100646","A simulation-based digital twin model for data-driven decision optimization",2025,20
+"forward","https://openalex.org/W4408771914","https://doi.org/10.3390/s25072023","Research on Digital Twin Modeling and Fault Diagnosis Methods for Rolling Bearings",2025,20
+"forward","https://openalex.org/W4402830470","https://doi.org/10.1109/tpel.2024.3468271","A Digital Twin System for Two-Stage PMSM Rotor and Bearing Faults Identification Based on Deep Learning and Improved-RGB Acoustic Image",2024,20
+"backward","https://openalex.org/W4312243352","https://doi.org/10.1007/978-3-031-19849-6_12","Twinning-by-Construction: Ensuring Correctness for Self-adaptive Digital Twins",2022,19
+"forward","https://openalex.org/W7124472715","https://doi.org/10.3390/ai7010031","Explainable Generative AI: A Two-Stage Review of Existing Techniques and Future Research Directions",2026,19
+"forward","https://openalex.org/W7139951491","https://doi.org/10.3390/bdcc10030094","Generative AI and the Foundation Model Era: A Comprehensive Review",2026,19
+"forward","https://openalex.org/W4407058978","https://doi.org/10.1016/j.smhl.2025.100541","Smart health practices: Strategies to improve healthcare efficiency through digital twin technology",2025,19
+"backward","https://openalex.org/W4399511927","https://doi.org/10.48550/arxiv.2406.04734","Generative AI Models: Opportunities and Risks for Industry and Authorities",2024,18
+"backward","https://openalex.org/W4297721798","https://doi.org/10.1007/978-3-031-16245-9_8","Railway Digital Twins and Artificial Intelligence: Challenges and Design Guidelines",2022,18
+"backward","https://openalex.org/W4412373126","https://doi.org/10.30574/ijsra.2025.16.1.2087","Digital Twins and Federated Learning for Industrial Internet of Things",2025,18
+"backward","https://openalex.org/W4383900356","https://doi.org/10.1007/978-3-031-37586-6_9","Digital Twins for IoT Security Management",2023,18
+"backward","https://openalex.org/W4206102737","https://doi.org/10.3390/app12020553","A Novel Embedding Model Based on a Transition System for Building Industry-Collaborative Digital Twin",2022,18
+"forward","https://openalex.org/W4416641874","https://doi.org/10.3390/app152312509","Fault Prediction Method Towards Rolling Element Bearing Based on Digital Twin and Deep Transfer Learning",2025,18
+"forward","https://openalex.org/W4388037806","https://doi.org/10.1109/asyu58738.2023.10296546","A Hybrid CNN-LSTM Framework for Unsupervised Anomaly Detection in Water Distribution Plant",2023,18
+"forward","https://openalex.org/W4413025518","https://doi.org/10.69517/cser.2025.02.01.0004","Generative AI: A survey of historical development, emerging trends, and future outlook",2025,17
+"forward","https://openalex.org/W4416349857","https://doi.org/10.1016/j.jisa.2025.104299","Cybersecurity Digital Twins: Concept, blueprint, and challenges for multi-ownership digital service chains",2025,17
+"forward","https://openalex.org/W4376137803","https://doi.org/10.3390/app13105916","Special Issue on Unsupervised Anomaly Detection",2023,17
+"forward","https://openalex.org/W4403172194","https://doi.org/10.3390/math12193124","Development of a Digital Twin Driven by a Deep Learning Model for Fault Diagnosis of Electro-Hydrostatic Actuators",2024,17
+"backward","https://openalex.org/W4294169495","https://doi.org/10.3390/s22176630","Adaptive Points Sampling for Implicit Field Reconstruction of Industrial Digital Twin",2022,16
+"backward","https://openalex.org/W3182206488","https://doi.org/10.1561/9781680838770.ch7","7. The Human-Digital Twin in the manufacturing industry: current perspectives and a glimpse of future",2021,16
+"forward","https://openalex.org/W4410910304","https://doi.org/10.1016/j.jece.2025.117379","Enhancing large language models by integrating domain knowledge based data-driven small models for anomaly diagnosis and trouble shooting in wastewater treatment plants",2025,16
+"forward","https://openalex.org/W4412955087","https://doi.org/10.1007/s44444-025-00030-w","Digital twin-enabled surface quality prediction and optimization in dry turning of Ti6Al4V using ANFIS and genetic algorithm",2025,16
+"forward","https://openalex.org/W4416958461","https://doi.org/10.3390/electronics14234699","The Global Importance of Machine Learning-Based Wearables and Digital Twins for Rehabilitation: A Review of Data Collection, Security, Edge Intelligence, Federated Learning, and Generative AI",2025,16
+"forward","https://openalex.org/W4412626252","https://doi.org/10.1016/j.oceaneng.2025.122198","Virtual-physical collaborative intelligent fault diagnosis for marine rotating machinery under data scarcity towards digital twin",2025,16
+"forward","https://openalex.org/W4414179497","https://doi.org/10.1080/27525783.2025.2533858","Digital twin in railway industry: a bibliometric analysis and systematic review",2025,16
+"forward","https://openalex.org/W4394585889","https://doi.org/10.1109/jsen.2024.3384275","Anomaly Detection Based on Data Super-Resolution in Industrial Cyber–Physical Systems With Multirate Sampling",2024,16
+"forward","https://openalex.org/W4413097894","https://doi.org/10.1016/j.ress.2025.111496","Maintenance planning using a digital twin: principles and case studies",2025,16
+"forward","https://openalex.org/W4415436935","https://doi.org/10.1016/j.eswa.2025.130062","Digital twin-based anomaly detection under concept drift: A comparison between iterative batch learning and incremental learning approaches",2025,16
+"forward","https://openalex.org/W4307638259","https://doi.org/10.12913/22998624/152927","Demonstrator of a Digital Twin for Education and Training Purposes as a Web Application",2022,16
+"backward","https://openalex.org/W4390176244","https://doi.org/10.3390/s24010094","Sim2Real: Generative AI to Enhance Photorealism through Domain Transfer with GAN and Seven-Chanel-360°-Paired-Images Dataset",2023,15
+"backward","https://openalex.org/W4400228826","https://doi.org/10.1109/mnet.2024.3421940","Spatial Channel State Information Prediction With Generative AI: Toward Holographic Communication and Digital Radio Twin",2024,15
+"backward","https://openalex.org/W4285048064","https://doi.org/10.1016/j.ifacol.2022.04.223","Toward a self-adaptive digital twin based Active learning method: an application to the lumber industry",2022,15
+"backward","https://openalex.org/W4308632662","https://doi.org/10.1145/3550356.3558516","Measuring the fidelity of digital twin systems",2022,15
+"forward","https://openalex.org/W7163810105","https://doi.org/10.1080/20964471.2026.2678046","Digital twins as decision infrastructure: evolution, architecture, and research roadmap",2026,15
+"forward","https://openalex.org/W4407367492","https://doi.org/10.1016/j.engappai.2025.110155","A dual-discriminator network based on Sobel gradient operator for digital twin-assisted fault diagnosis",2025,15
+"backward","https://openalex.org/W4390091558","https://doi.org/10.48550/arxiv.2312.12482","New Horizons: Pioneering Pharmaceutical R&D with Generative AI from lab to the clinic -- an industry perspective",2023,14
+"backward","https://openalex.org/W4393166187","https://doi.org/10.1016/j.nlp.2024.100064","Utilization of generative AI for the characterization and identification of visual unknowns",2024,14
+"backward","https://openalex.org/W4402474001","https://doi.org/10.1109/ccece59415.2024.10667177","Industrial Large Model: Toward A Generative AI for Industry",2024,14
+"backward","https://openalex.org/W3200963759","https://doi.org/10.1115/gt2021-58925","AI Assisted High Fidelity Multi-Physics Digital Twin of Industrial Gas Turbines",2021,14
+"forward","https://openalex.org/W4413150863","https://doi.org/10.1088/1361-6501/adfaf8","Advances in digital twinning for bearing fault diagnosis: a literature review",2025,14
+"forward","https://openalex.org/W7136178863","https://doi.org/10.1109/access.2026.3674387","Digital Twins Beyond Monitoring: A Survey on Predictive Control, Cybersecurity, and Storage Integration in PV-Enabled Smart Grids",2026,14
+"forward","https://openalex.org/W7117127689","https://doi.org/10.1016/j.engappai.2025.113594","A comprehensive review on generative artificial intelligence models for fault diagnostics and prognostics of rotating machineries",2025,14
+"forward","https://openalex.org/W4403839263","https://doi.org/10.3390/pr12112357","Conditional Generative Adversarial Networks with Optimized Machine Learning for Fault Detection of Triplex Pump in Industrial Digital Twin",2024,14
+"forward","https://openalex.org/W4414989478","https://doi.org/10.48550/arxiv.2506.20435","The Composition of Digital Twins for Systems-of-Systems: a Systematic Literature Review",2025,14
+"backward","https://openalex.org/W4392412501","https://doi.org/10.1109/swc57546.2023.10448804","Digital Twin Enhanced Critical Infrastructure Life Cycle Security",2023,13
+"forward","https://openalex.org/W7120195884","https://doi.org/10.1080/10589759.2025.2610726","A digital twin-driven cross-domain adaptation method for bearing intelligent fault diagnosis",2026,13
+"forward","https://openalex.org/W4405396699","https://doi.org/10.1145/3708534","MeDeT: Medical Device Digital Twins Creation with Few-shot Meta-learning",2025,13
+"forward","https://openalex.org/W4410639653","https://doi.org/10.1109/cies64955.2025.11007631","Digital Twin-Based Federated Transfer Learning for Anomaly Detection in Industrial IoT",2025,13
+"forward","https://openalex.org/W4396705703","https://doi.org/10.3390/designs8030040","Scalable Compositional Digital Twin-Based Monitoring System for Production Management: Design and Development in an Experimental Open-Pit Mine",2024,13
+"forward","https://openalex.org/W7149629487","https://doi.org/10.1016/j.engappai.2026.114689","Digital twin driven fault diagnosis method for early faults of hydraulic system",2026,13
+"forward","https://openalex.org/W7117471025","https://doi.org/10.1016/j.aei.2025.104273","Engineformer: A digital twin model for predicting aero-engine performance and degradation",2025,13
+"forward","https://openalex.org/W4415179072","https://doi.org/10.1109/tts.2025.3615624","Digital Twins and Cyber–Physical Systems Toward the Digitalization of Power and Energy Systems",2025,13
+"backward","https://openalex.org/W4395443221","https://doi.org/10.48550/arxiv.2404.14635","Digital Twins for forecasting and decision optimisation with machine learning: applications in wastewater treatment",2024,12
+"backward","https://openalex.org/W4404316777","https://doi.org/10.1109/tii.2024.3485808","Enhancing Multivariate Time Series Anomaly Detection With an Inference Stacked Recurrent-Autoencoder in Strong Mechanistic Contexts",2024,12
+"forward","https://openalex.org/W4405614421","https://doi.org/10.1016/j.isatra.2024.12.014","A faulty simulation model guided Ramanujan Digital twin architecture for rotating machine health monitoring",2024,12
+"forward","https://openalex.org/W4410737796","https://doi.org/10.1109/jiot.2025.3573710","Multihop Routing for IoT-Based Digital Twin: Novel Metaheuristic Approaches",2025,12
+"backward","https://openalex.org/W4396554471","https://doi.org/10.5220/0012736200003708","Generative AI for Productivity in Industry and Education",2024,11
+"backward","https://openalex.org/W2907791914","https://doi.org/10.1109/iecon.2018.8592906","A Geometric Approach to Clustering Based Anomaly Detection for Industrial Applications",2018,11
+"forward","https://openalex.org/W7164736062","https://doi.org/10.1038/s41598-026-58348-7","Digital twin–driven multiscale modelling for real-time defect prediction in metal additive manufacturing",2026,11
+"forward","https://openalex.org/W4413734402","https://doi.org/10.1007/978-3-032-03515-8_36","Integrating Large Language Models and Digital Twins in Manufacturing: Opportunities and Challenges for Production Logistics and Assembly Environments",2025,11
+"forward","https://openalex.org/W4401590935","https://doi.org/10.1016/j.engfailanal.2024.108772","Few-shot reliability evaluation of tribopairs degradation based on active learning supported generative adversarial network",2024,11
+"forward","https://openalex.org/W4415125417","https://doi.org/10.1109/tr.2025.3616633","Reliability Modeling and Analysis of Digital Twin-Driven Cyber-Physical Manufacturing Systems",2025,11
+"forward","https://openalex.org/W7135205298","https://doi.org/10.1016/j.ymssp.2026.114136","A method for discontinuous data repair and precise health monitoring of rolling bearings integrating particle filtering and digital twin",2026,11
+"forward","https://openalex.org/W4401870248","https://doi.org/10.1115/1.4066360","Data-Driven Generative Model Aimed to Create Synthetic Data for the Long-Term Forecast of Gas Turbine Operation",2024,11
+"forward","https://openalex.org/W7133202299","https://doi.org/10.3389/fcomp.2026.1757450","Semantic foundations for digital twins: the contribution of ontological analysis",2026,11
+"forward","https://openalex.org/W4416060460","https://doi.org/10.1016/j.future.2025.108240","Semantic drift evaluation in language and data-specific digital twin frameworks",2025,11
+"forward","https://openalex.org/W4412871971","https://doi.org/10.1016/j.compind.2025.104332","A sensor-integrated digital twin framework for molten pool monitoring of laser powder bed fusion",2025,11
+"forward","https://openalex.org/W4383501060","https://doi.org/10.1016/j.asoc.2023.110608","Sequence-to-sequence digital twin model in chemical plants with internal rolling training algorithm",2023,11
+"forward","https://openalex.org/W4387578399","https://doi.org/10.1007/s10489-023-05029-x","Variable-wise generative adversarial transformer in multivariate time series anomaly detection",2023,11
+"forward","https://openalex.org/W4401229044","https://doi.org/10.1088/1742-6596/2803/1/012060","Digital twin for mobile robot modeling and simulation",2024,11
+"backward","https://openalex.org/W3165720204","https://doi.org/10.1145/3459960.3459978","Architecture Blueprint Enabling Distributed Digital Twins",2021,10
+"backward","https://openalex.org/W4416999169","https://doi.org/10.3390/jmmp9120400","A Bidirectional Digital Twin System for Adaptive Manufacturing",2025,10
+"backward","https://openalex.org/W4233948334","https://doi.org/10.1115/1.4044781","Anomaly Detection in Gas Turbine Time Series by Means of Bayesian Hierarchical Models",2019,10
+"forward","https://openalex.org/W7118264213","https://doi.org/10.3390/technologies14010046","Digital Twin-Based Lifecycle Methodology for Ensuring Safety of NPP/SMR I&C Systems",2026,10
+"forward","https://openalex.org/W7161150470","https://doi.org/10.1007/s42524-026-5359-0","Foundation model-based generative AI for smart manufacturing: A paradigm shift",2026,10
+"forward","https://openalex.org/W4409951206","https://doi.org/10.38124/ijisrt/25apr1470","Advancing Healthcare Systems with Generative AI-Driven Digital Twins",2025,10
+"forward","https://openalex.org/W4414497598","https://doi.org/10.5120/ijca2025925641","Digital Twin-Enabled Anomaly Detection for Industrial IoT Using Explainable AI",2025,10
+"forward","https://openalex.org/W4402263201","https://doi.org/10.1109/tcpmt.2024.3454991","Extremely Rare Anomaly Detection Pipeline in Semiconductor Bonding Process With Digital Twin-Driven Data Augmentation Method",2024,10
+"forward","https://openalex.org/W4414599625","https://doi.org/10.1177/14759217251368750","Digital Twins-based prognostic and health management processes for rotating machinery: a review",2025,10
+"forward","https://openalex.org/W4414270257","https://doi.org/10.1109/access.2025.3611269","Digital Twins in Manufacturing: A Systematic Literature Review With Retrieval-Augmented Generation",2025,10
+"backward","https://openalex.org/W4402353266","https://doi.org/10.1109/ijcnn60899.2024.10650688","An Open-source Cross-Industry and Cloud-agnostic Generative AI Platform",2024,9
+"backward","https://openalex.org/W4393141347","https://doi.org/10.1109/hpcc-dss-smartcity-dependsys60770.2023.00141","Integrating Machine Learning and Social Sensing in Smart City Digital Twin for Citizen Feedback",2023,9
+"forward","https://openalex.org/W7117486807","https://doi.org/10.3390/app16010318","Cyber–Physical Systems in Healthcare Based on Medical and Social Research Reflected in AI-Based Digital Twins of Patients",2025,9
+"forward","https://openalex.org/W7117992228","https://doi.org/10.1016/j.measurement.2025.120194","Digital twin-based enhancement of vibration measurements for gearbox monitoring under data scarcity",2026,9
+"forward","https://openalex.org/W4415542587","https://doi.org/10.1177/14759217251385982","Digital twin-driven feature enhancement generative adversarial network for rolling bearings fault diagnosis",2025,9
+"forward","https://openalex.org/W4410639858","https://doi.org/10.1109/cisdbcompanion65092.2025.11010678","Digital Twin Knowledge Distillation for Federated Semi-Supervised Industrial IoT DDoS Detection",2025,9
+"forward","https://openalex.org/W4402156266","https://doi.org/10.1109/icc51166.2024.10622717","Blockchain-aided Collaborative Threat Detection for Securing Digital Twin-based IIoT Networks",2024,9
+"forward","https://openalex.org/W4411866553","https://doi.org/10.1016/j.jprocont.2025.103475","Charge process management of lithium-ion batteries based on digital twins: A new way to extend life",2025,9
+"forward","https://openalex.org/W7138845176","https://doi.org/10.1016/j.neucom.2026.133390","Generative adversarial networks in health management of rotating machinery: Survey, recent advances and perspectives",2026,9
+"forward","https://openalex.org/W7154562459","https://doi.org/10.63125/m7zdfp94","Resilient Smart Manufacturing Systems Using Predictive Analytics and Digital Twin Technologies",2025,9
+"backward","https://openalex.org/W7126108541","https://doi.org/10.1109/wpmc67460.2025.11351140","Architecting the Future Factory: Industrial PLC-IoT, Digital Twins and Predictive AI based Maintenance",2025,8
+"forward","https://openalex.org/W7164045800","https://doi.org/10.3390/asi9060123","A Critical Analysis and Roadmap for the Development and Implementation of Predictive Maintenance Digital Twins",2026,8
+"forward","https://openalex.org/W7167478580","https://doi.org/10.3390/app16136762","Research on Remaining Useful Life Prediction of Bearing with Digital Twin and TSMixer",2026,8
+"forward","https://openalex.org/W4408293932","https://doi.org/10.3390/sym17030406","Residual Life Prediction of Rolling Bearings Driven by Digital Twins",2025,8
+"forward","https://openalex.org/W4406461706","https://doi.org/10.1109/bigdata62323.2024.10825525","Data-Driven Anomaly Detection in Smart-Railways through Self-Adaptation, Process Mining, and Digital Twins",2024,8
+"forward","https://openalex.org/W4386214338","https://doi.org/10.1109/csr57506.2023.10224945","Merging Model-Based and Data-Driven Approaches for Resilient Systems Digital Twins Design",2023,8
+"forward","https://openalex.org/W4413466356","https://doi.org/10.1016/j.measurement.2025.118753","A hybrid digital twin model for quantitative prediction of defect sizes and acceleration responses of rolling bearings with sparse measured data",2025,8
+"forward","https://openalex.org/W7130847503","https://doi.org/10.1016/j.asoc.2026.114870","Lifelong updating of digital twin models for degraded systems using autoencoder and LSTM",2026,8
+"forward","https://openalex.org/W4409196658","https://doi.org/10.1016/j.ress.2025.111075","Digital Twin Model and Platform Based on a Dual System for Control Rod Drive Mechanism Safety",2025,8
+"forward","https://openalex.org/W7202038292","https://doi.org/10.1007/978-3-032-22934-2_17","Enabling Cybersecurity Education Through Digital Twins and Generative AI",2026,8
+"forward","https://openalex.org/W4387571150","https://doi.org/10.1007/s42979-023-02228-8","Design and Optimization of Feedback Controllers for Motion Control in the Manufacturing System for Digital Twin",2023,8
+"backward","https://openalex.org/W4309637979","https://doi.org/10.1007/978-3-031-20601-6_38","Digital Twin in Facility Management Operational Decision Making and Predictive Maintenance",2022,7
+"backward","https://openalex.org/W4395028701","https://doi.org/10.1109/percomworkshops59983.2024.10502444","Representation of Machine Learning Models to Enhance Simulation Capabilities Within Digital Twins in Personalized Healthcare",2024,7
+"backward","https://openalex.org/W4403577885","https://doi.org/10.1145/3627673.3679099","Tutorial on Landing Generative AI in Industrial Social and E-commerce Recsys",2024,7
+"backward","https://openalex.org/W4407262313","https://doi.org/10.1002/asmb.2923","IIoT and Digital Twin: A Systematic Literature Review and Looking Beyond the State",2025,7
+"backward","https://openalex.org/W4416157209","https://doi.org/10.48550/arxiv.2511.06119","Digital Twins and Their Applications in Modeling Different Levels of Manufacturing Systems: A Review",2025,7
+"backward","https://openalex.org/W4200516041","https://doi.org/10.1109/ictc52510.2021.9621047","Anomaly Detection in Semiconductor Cleanroom Using Isolation Forest",2021,7
+"backward","https://openalex.org/W4386597400","https://doi.org/10.1109/frse58934.2023.00036","Architecture and Implementation of High-Fidelity Digital Twins for Industrial Robots",2023,7
+"forward","https://openalex.org/W4413161793","https://doi.org/10.1680/jstbu.25.00086","Research on the intelligent construction of prefabricated building based on digital twin",2025,7
+"forward","https://openalex.org/W7105614842","https://doi.org/10.1109/tce.2025.3632401","Utilizing AI-Driven 6G Medical Informatics and Consumer Electronics for Early Injury Classification and Response With a Self-Learning Healthcare Digital Twin",2025,7
+"forward","https://openalex.org/W4417190956","https://doi.org/10.1007/s42417-025-02252-3","Towards Accurate Gear Fault Diagnosis: Hybrid Data Enrichment by Digital Twins for Machine Learning-Based Monitoring",2025,7
+"forward","https://openalex.org/W7130336633","https://doi.org/10.1016/j.applthermaleng.2026.130279","A digital twin approach for micro gas turbine performance based on a hybrid model",2026,7
+"forward","https://openalex.org/W4414300054","https://doi.org/10.1016/j.future.2025.108146","Reservoir computing for enhanced fidelity in hierarchical digital twin ecosystems",2025,7
+"forward","https://openalex.org/W4410773667","https://doi.org/10.3390/machines13060464","Digital Twin-Driven Condition Monitoring System for Traditional Complex Machinery in Service",2025,7
+"forward","https://openalex.org/W4405961981","https://doi.org/10.18517/ijaseit.14.6.20451","Comprehensive Analysis and Improved Techniques for Anomaly Detection in Time Series Data with Autoencoder Models",2024,7
+"forward","https://openalex.org/W7131088310","https://doi.org/10.1109/access.2026.3667206","Digital Twin Synthetic Dataset for Bearing Fault Diagnosis in Industrial Spindles",2026,7
+"backward","https://openalex.org/W4401326971","https://doi.org/10.3390/s24155062","Machine Learning for IoT Applications and Digital Twins",2024,6
+"backward","https://openalex.org/W4405935497","https://doi.org/10.1109/irc63610.2024.00051","Enabling Intelligent Robotic Visual Inspection in the Railway Industry with Generative AI",2024,6
+"backward","https://openalex.org/W4388100974","https://doi.org/10.1109/aibthings58340.2023.10292454","IIoDT: Industrial Internet of Digital Twins for Hierarchical Asset Management in Manufacturing",2023,6
+"backward","https://openalex.org/W4313526182","https://doi.org/10.1109/sec54971.2022.00031","Poster: Enabling High-Fidelity and Real-Time Mobility Digital Twin with Edge Computing",2022,6
+"forward","https://openalex.org/W7117407062","https://doi.org/10.1016/j.cie.2025.111783","Virtual-physical mapping network-driven digital twin for intelligent fault diagnosis with imbalanced samples",2025,6
+"forward","https://openalex.org/W4416677406","https://doi.org/10.1109/models67397.2025.00019","A Method for Model-Driven Engineering of Digital Twins in Manufacturing",2025,6
+"forward","https://openalex.org/W4400062337","https://doi.org/10.1109/msn60784.2023.00049","DPG-DT: Differentially Private Generative Digital Twin for Imbalanced Learning in Industrial IoT",2023,6
+"forward","https://openalex.org/W4414093548","https://doi.org/10.1016/j.jclepro.2025.146515","Full life cycle remaining useful life prediction of offshore wind turbine bearings based on digital twin and improved DeepESN",2025,6
+"forward","https://openalex.org/W7133297521","https://doi.org/10.48550/arxiv.2603.01621","Information-Theoretic Digital Twins for Stealthy Attack Detection in Industrial Control Systems: A Closed-Form KL Divergence Approach",2026,6
+"forward","https://openalex.org/W7162106276","https://doi.org/10.1016/j.jii.2026.101133","Operator-in-the-loop digital twin interaction for adaptive AMR fleet management and incident response decision support",2026,6
+"backward","https://openalex.org/W2980469003",NA,"Predictive Maintenance for off-road vehicles based on Hidden Markov Models and Autoencoders for trend Anomaly Detection.",2019,5
+"backward","https://openalex.org/W4405586553","https://doi.org/10.46519/ij3dptdi.1452734","AN INDUSTRIAL APPLICATION OF DIGITAL TWIN FOR A SMART FACTORY MODEL USING COPPELIASIM",2024,5
+"backward","https://openalex.org/W4380568825","https://doi.org/10.53829/ntr202003fa1","A Digital World of Humans and Society--Digital Twin Computing",2020,5
+"forward","https://openalex.org/W7127887545","https://doi.org/10.1007/s42417-026-02347-5","Digital Twin for Stochastic Systems Coupled with a Nonlinear Energy Sink Under Harmonic and Gaussian White Noise Excitation",2026,5
+"forward","https://openalex.org/W7130458205","https://doi.org/10.1016/j.procir.2025.09.012","Generative AI for Predictive Maintenance for Manufacturing: A Survey",2026,5
+"forward","https://openalex.org/W7160048157","https://doi.org/10.1016/j.rcim.2026.103321","Industrial digital twin for intelligent manufacturing: Key technologies, core challenges, applications, and forward-looking trends",2026,5
+"forward","https://openalex.org/W4415141198","https://doi.org/10.48550/arxiv.2507.11974","A Review of Generative AI in Aquaculture: Foundations, Applications, and Future Directions for Smart and Sustainable Farming",2025,5
+"forward","https://openalex.org/W4417113999","https://doi.org/10.3390/electronics14244806","A Dual Digital Twin Framework for Reinforcement Learning: Bridging Webots and MuJoCo with Generative AI and Alignment Strategies",2025,5
+"forward","https://openalex.org/W4415071364","https://doi.org/10.1016/j.rineng.2025.107649","Physics-constrained twin network: A cross-equipment domain adaptation diagnosis framework based on digital twin information transfer",2025,5
+"forward","https://openalex.org/W7118492699","https://doi.org/10.48550/arxiv.2601.01701","Digital Twin-Driven Communication-Efficient Federated Anomaly Detection for Industrial IoT",2026,5
+"forward","https://openalex.org/W7129057979","https://doi.org/10.1109/ticps.2026.3665499","A Verifiable Digital Twin-Aided AI (DTAI) Agent-Based Production System Framework With Causally Consistent Symbiotic Simulation",2026,5
+"forward","https://openalex.org/W7129386187","https://doi.org/10.3390/info17020209","Enhancing IIoT Security Using Digital Twins in Industry 5.0: A Systematic Literature Review",2026,5
+"forward","https://openalex.org/W4408918818","https://doi.org/10.3390/s25072098","Unsupervised Process Anomaly Detection and Identification Using the Leave-One-Variable-Out Approach",2025,5
+"forward","https://openalex.org/W4414140446","https://doi.org/10.1109/iwssip66997.2025.11151958","Anomaly Detection in Digital Twins: Leveraging AI for Real-Time Insight",2025,5
+"forward","https://openalex.org/W4414096960","https://doi.org/10.1016/j.energy.2025.138414","Thrust estimation in limited ground test data scenarios: A digital twin-driven method for gas turbines with performance variability",2025,5
+"forward","https://openalex.org/W4386331419","https://doi.org/10.1515/tjj-2023-0040","In-service load calculation surrogate models for high-pressure turbine blade life digital twin",2023,5
+"forward","https://openalex.org/W7128530370","https://doi.org/10.1109/access.2026.3663445","Implementing an Operational Digital Twin for Optimizing Water Motor Operations in Resource-Constrained Environments",2026,5
+"forward","https://openalex.org/W7154493440","https://doi.org/10.1016/j.future.2026.108529","Digital twin architecture for Ceramics 5.0",2026,5
+"forward","https://openalex.org/W7104285614","https://doi.org/10.1016/j.actaastro.2025.11.014","Review of the digital twin design of the smart satellite thermal control structure",2025,5
+"forward","https://openalex.org/W7131133852","https://doi.org/10.1016/j.compind.2026.104460","SyntheITS: Synthetic industrial time-series data with prior knowledge and deep generative models for equipment anomaly detection under small samples",2026,5
+"forward","https://openalex.org/W4409323076","https://doi.org/10.1016/j.jocs.2025.102589","Time series forecasting for multidimensional telemetry data based on Generative Adversarial Network in a Digital Twin",2025,5
+"forward","https://openalex.org/W4391558176","https://doi.org/10.1109/ceect59667.2023.10420619","Photovoltaic Power Generation Power Prediction Method Based on Digital Twins and Deep Learning",2023,5
+"forward","https://openalex.org/W4410956891","https://doi.org/10.1080/00207543.2025.2512447","A digital twin-based cyber-physical system for resilient short-term equipment leasing",2025,5
+"backward","https://openalex.org/W4390482489","https://doi.org/10.1109/seaa60479.2023.00035","ML-based Digital Twin for anomaly detection: a case-study on Turtle soccer robots",2023,4
+"backward","https://openalex.org/W4315777689","https://doi.org/10.1109/icsc56524.2022.10009580","A Study on Anomaly Detection with Deep Learning Models for IoT Time Series Sensor Data",2022,4
+"forward","https://openalex.org/W7131410968","https://doi.org/10.4018/979-8-3373-4159-0.ch006","Artificial Intelligence and Digital Twin Synergy for Predictive Maintenance and Fault Detection in Wind Turbines",2026,4
+"forward","https://openalex.org/W4416210583","https://doi.org/10.1007/s44163-025-00557-6","Industrial applications of generative artificial intelligence: transformations in processes, design, and production",2025,4
+"forward","https://openalex.org/W4417462010","https://doi.org/10.3390/info16121114","GenIIoT: Generative Models Aided Proactive Fault Management in Industrial Internet of Things",2025,4
+"forward","https://openalex.org/W4414272644","https://doi.org/10.1088/1361-6501/ae0819","Digital twin-driven zero-shot transfer diagnosis for rolling bearing faults under data-scarce conditions",2025,4
+"forward","https://openalex.org/W7129392668","https://doi.org/10.1109/jiot.2026.3665536","Behavior-Driven Real-Time Risk Assessment for Secure Fusion of Social IoT and Digital Twins",2026,4
+"forward","https://openalex.org/W7140324671","https://doi.org/10.1016/j.pmcj.2026.102214","Recent trends in artificial intelligence for anomaly detection and their applications in low power wireless networks",2026,4
+"forward","https://openalex.org/W7140938619","https://doi.org/10.1016/j.comnet.2026.112250","From prediction to protection: A network digital twin framework for traffic monitoring and anomaly detection",2026,4
+"forward","https://openalex.org/W7128466216","https://doi.org/10.70102/afts.2025.1834.1256","DIGITAL TWIN–BASED INTELLIGENT MONITORING OF INDUSTRIAL SYSTEMS USING EXPLAINABLE AI",2025,4
+"forward","https://openalex.org/W7221718349","https://doi.org/10.21203/rs.3.rs-11307626/v1","Cognitive Digital Twin-Driven Explainable AI Framework for Adaptive Detection of Zero-Day Cyber Threats",2026,4
+"forward","https://openalex.org/W4410853102","https://doi.org/10.1109/icdsaai65575.2025.11011764","Enhancing Cybersecurity in Digital Twin Systems: Mitigating Challenges and Defending Against Threats",2025,4
+"forward","https://openalex.org/W4413018003","https://doi.org/10.1109/medcomnet65822.2025.11103570","Preventing Data Integrity Breaches in IoT Applications Using Digital Twins",2025,4
+"forward","https://openalex.org/W4415156658","https://doi.org/10.1145/3750069.3750102","Cyber Digital Twin to improve Security Education: the RedTeam Knife approach",2025,4
+"forward","https://openalex.org/W7124767122","https://doi.org/10.1016/j.energy.2026.140035","Hybrid symbolic regression framework for digital twin modeling of gas internal combustion engines",2026,4
+"forward","https://openalex.org/W4410227248","https://doi.org/10.1109/wcnc61545.2025.10978642","A Digital Twin Framework for PV Panels",2025,4
+"forward","https://openalex.org/W7118169909","https://doi.org/10.1108/978-1-83708-112-720261005","Designing a Digital Twin Strategy for HR Transformation",2026,4
+"forward","https://openalex.org/W7162072495","https://doi.org/10.3390/automation7030077","State-of-the-Art on Digital Twin Technologies for Industrial Applications and the Federated Digital Twin Lifecycle Model (F-DTLM)",2026,4
+"forward","https://openalex.org/W4417329384","https://doi.org/10.3390/machines13121141","Digital Twin Approaches for Gear NVH Optimization: A Literature Review of Modeling, Data Integration, and Validation Gaps",2025,4
+"forward","https://openalex.org/W7125593770","https://doi.org/10.1016/j.neucom.2026.132814","Digital twin-driven gearbox fault diagnosis with model-expandable incremental learning",2026,4
+"forward","https://openalex.org/W4411343968","https://doi.org/10.3390/app15126671","Digital Twin-Driven Virtual–Real Hybrid Framework Based on Parameter Identification for Bearing Thermal Prediction",2025,4
+"backward","https://openalex.org/W4386150550","https://doi.org/10.48550/arxiv.2308.11644","Synergistic Signal Denoising for Multimodal Time Series of Structure Vibration",2023,3
+"backward","https://openalex.org/W4403791018","https://doi.org/10.1145/3664647.3689702","An Innovative Industry Program in A New Era of Multimedia with Generative AI",2024,3
+"backward","https://openalex.org/W4394628378","https://doi.org/10.1109/iiai-aai-winter61682.2023.00038","Transformer and CNN Comparison for Time Series Classification Model",2023,3
+"backward","https://openalex.org/W4387412723","https://doi.org/10.1007/978-3-031-37003-8_23","Digital Twin Output Functions and Statistical Performance Metrics for Engineering Dynamic Applications",2023,3
+"forward","https://openalex.org/W7125581375","https://doi.org/10.69739/jcsp.v3i1.1550","Autonomous AI-Enabled Digital Twins for Socio-Technical Systems: Architectures, Autonomy Levels, and Governance - A Comparative Review",2026,3
+"forward","https://openalex.org/W7202293453","https://doi.org/10.3390/educsci16081287","A Competency-Based Educational Methodology for Smart Maintenance: Integrating Condition Monitoring, IoT, and Generative Artificial Intelligence",2026,3
+"forward","https://openalex.org/W4415118369","https://doi.org/10.22495/cbsrv6i4art4","Valuation of corporate strategy for adopting generative artificial intelligence in B2B operations",2025,3
+"forward","https://openalex.org/W4416109937","https://doi.org/10.1080/10426914.2025.2586496","Developing an offline digital twin framework for predicting surface roughness in machining of Ti6Al4V alloy",2025,3
+"forward","https://openalex.org/W7130558332","https://doi.org/10.1109/icetce66848.2025.11388090","Digital Twins in 2025: A Comprehensive Review of Current Trends, Challenges, and Future Directions",2025,3
+"forward","https://openalex.org/W7171555083","https://doi.org/10.1016/j.measurement.2026.122700","Physics-constrained digital twin for virtual measurement generation and few-shot bearing fault characterization",2026,3
+"forward","https://openalex.org/W4405640717","https://doi.org/10.3390/app142411947","MPIFNet: A Multi-Path Information Fusion Fault Diagnosis Network Based on Time Series Two-Dimensional Transformation",2024,3
+"forward","https://openalex.org/W7161244884","https://doi.org/10.1016/j.compeleceng.2026.111224","Explainable anomaly detection and root cause analysis in autonomic IoT networks using unsupervised and light supervised learning",2026,3
+"forward","https://openalex.org/W7164297381","https://doi.org/10.60097/acig/221493","A Cybersecurity Digital Twin Architecture for Modelling Threats in Interconnected Systems",2026,3
+"forward","https://openalex.org/W4413333980","https://doi.org/10.22266/ijies2025.0930.43","Sequential-Attention Based Neural Architecture Integrating BiLSTM and Multi-Head Attention for Dynamic Anomaly Detection in IoT Environments",2025,3
+"forward","https://openalex.org/W4416985144","https://doi.org/10.14445/22315381/ijett-v73i11p112","A Multi-Model Digital Twin-Based Intrusion Detection System: Integrating Autoencoder, DNN, and Anomaly Detection for Robust Cyber Threat Identification",2025,3
+"forward","https://openalex.org/W7117468712","https://doi.org/10.31449/inf.v49i4.10508","Edge-Based Real-Time IIoT Anomaly Detection Using Semi-Supervised CNN-Attention Model with Cross-Protocol Capabilities",2025,3
+"forward","https://openalex.org/W7117547492","https://doi.org/10.18267/j.aip.291","Digital Twins in the Context of Ensuring Sustainable Industrial Development",2025,3
+"forward","https://openalex.org/W7125585088","https://doi.org/10.1016/j.bcra.2026.100450","Blockchain-Assisted Privacy-Preserving and Secure Access Control for IoT-Enabled Digital Twin",2026,3
+"forward","https://openalex.org/W4415293755","https://doi.org/10.3390/machines13100943","Encoding Multivariate Time Series of Gas Turbine Data as Images to Improve Fault Detection Reliability",2025,3
+"forward","https://openalex.org/W4417416607","https://doi.org/10.3389/frai.2025.1675132","Autonomous cyber-physical security middleware for IoT: anomaly detection and adaptive response in hybrid environments",2025,3
+"forward","https://openalex.org/W7162302217","https://doi.org/10.3390/app16115293","When Models Fail: Trustworthy Anomaly Detection Under Distributional Drift via Dual-Layer Monitoring of Data and AI Behaviour",2026,3
+"forward","https://openalex.org/W7167340162","https://doi.org/10.1177/14759217261462579","Resonance-aware digital twin-driven data augmentation for bearing fault diagnosis under sample imbalance",2026,3
+"forward","https://openalex.org/W4410608945","https://doi.org/10.1109/icoact63339.2025.11004718","Next-Gen Healthcare Security: Quantum-Inspired Blockchain and Digital Twin Synergy",2025,3
+"forward","https://openalex.org/W7139917070","https://doi.org/10.1007/s10462-026-11660-0","Unified taxonomy for multivariate time series anomaly detection using deep learning",2026,3
+"forward","https://openalex.org/W4408703812","https://doi.org/10.1007/978-3-031-80785-5_34","Enhancing Efficiency in the Oil and Gas Industry Through Digital Twins: A Survey on Operational and Environmental Monitoring Variables",2025,3
+"forward","https://openalex.org/W4408325101","https://doi.org/10.1109/icicyta64807.2024.10912956","Anomaly Detection in Gas Pipes with an Ensemble Learning Approach: Combination of Random Forest and GBoost",2024,3
+"forward","https://openalex.org/W4413734635","https://doi.org/10.1007/978-3-032-03515-8_34","A Human Digital Twin Approach to Physical Hazard Management in the Manufacturing Environment: An Extensive Literature Review with a Conceptual Framework",2025,3
+"forward","https://openalex.org/W4416574368","https://doi.org/10.3390/pr13123775","Reinforcement-Learning-Based Decision Support for Industrial Enterprise Employees’ Digital Twin Management System",2025,3
+"backward","https://openalex.org/W4387007192","https://doi.org/10.1145/3603165.3607442","Attention Paper: How Generative AI Reshapes Digital Shadow Industry?",2023,2
+"backward","https://openalex.org/W4296063835","https://doi.org/10.1007/978-3-031-16411-8_62","Asset Description of Digital Twin for Resilient Production Control in Rechargeable Battery Production",2022,2
+"backward","https://openalex.org/W4312892181","https://doi.org/10.1109/etfa52439.2022.9921539","Construction of a Digital Twin for Reliability Analysis: A Case Study of a Storage Process",2022,2
+"forward","https://openalex.org/W7163707383","https://doi.org/10.1109/ojcs.2026.3701033","Federated Driver Digital Twin (FDDT): Secure, Adaptive, and Deployment-Oriented Private Models for Connected Vehicles",2026,2
+"forward","https://openalex.org/W7202130055","https://doi.org/10.1109/icdsbs69077.2026.11634862","A Safety-Constrained Agentic Digital Twin Framework for Predictive Maintenance in Smart Manufacturing Systems",2026,2
+"forward","https://openalex.org/W4413181107","https://doi.org/10.1109/eit64391.2025.11103680","Enhancing Fault and Cyberattack Detection in Power Systems Using Digital Twin and SVM",2025,2
+"forward","https://openalex.org/W4413304772","https://doi.org/10.1016/j.jnlssr.2025.100246","Leveraging digital twin for COVID-19 risk assessment in IoT-enhanced hospital pharmacies",2025,2
+"forward","https://openalex.org/W7127444835","https://doi.org/10.1109/tim.2026.3660420","Digital Twin-Driven Stacked Multiwavelet Domain Adaptation Network for Interpretable Intelligent Transfer Fault Diagnosis",2026,2
+"forward","https://openalex.org/W7164514761","https://doi.org/10.1088/1361-6501/ae7c9c","Digital twins assisted for fault diagnosis of bearing: a literature review",2026,2
+"forward","https://openalex.org/W7124431136","https://doi.org/10.1109/tii.2025.3631743","Digital Twin Enabled Automated Pin Defect Detection System for Aviation Electrical Connectors Using Structure-Aware Point Cloud",2026,2
+"forward","https://openalex.org/W4410886861","https://doi.org/10.1109/tetc.2025.3573051","d -TV-DBN: A Hierarchical and Distributed Architecture for Scalable Cyber-Physical Anomaly Detection With Bayesian Networks",2025,2
+"forward","https://openalex.org/W4417250993","https://doi.org/10.1109/models-c68889.2025.00045","Twin2Clouds: Cost-Aware Digital Twin Engineering and Deployment Across Federated Clouds",2025,2
+"forward","https://openalex.org/W4399266546","https://doi.org/10.1007/978-3-031-61379-1_18","Human Factors and Security in Digital Twins: Challenges and Future Prospects",2024,2
+"forward","https://openalex.org/W7108082581","https://doi.org/10.1016/j.jii.2025.101021","Information scene-augmented mapping for smart bearing whole life cycle digital twin",2025,2
+"forward","https://openalex.org/W7154691495","https://doi.org/10.1016/j.aei.2026.104694","An aero-engine digital twin modeling method based on steady-to-transient recursive distillation",2026,2
+"forward","https://openalex.org/W4410542676","https://doi.org/10.1016/j.cirpj.2025.04.015","Developing a digital twin system for a direct-drive electric screw press",2025,2
+"forward","https://openalex.org/W4413583156","https://doi.org/10.1016/j.tsep.2025.104011","Generative artificial intelligence embedded thermodynamic modeling of gas turbines for adaptive performance matching",2025,2
+"forward","https://openalex.org/W4414812208","https://doi.org/10.1007/s10489-025-06910-7","Research on full lifecycle health management of permanent magnet synchronous electric drum driven by digital twin with dynamic update",2025,2
+"forward","https://openalex.org/W4403058513","https://doi.org/10.33737/gpps24-tc-197","A digital twin-oriented data-physics-AI integrated framework for RUL prediction of gas turbine blade",2024,2
+"forward","https://openalex.org/W4405219565","https://doi.org/10.1109/tce.2024.3513316","An Adaptive Digital Twin-Driven Model Based on Consumer Internet of Things to Ensure the Safe Operation of Aero-Engine",2024,2
+"forward","https://openalex.org/W7127955914","https://doi.org/10.1007/s44443-026-00464-5","Building resilient national critical infrastructure: A digital twin-based framework for comprehensive insider and external threat detection",2026,2
+"forward","https://openalex.org/W7129068070","https://doi.org/10.3389/fbloc.2026.1719622","Integrating digital twins for optimized off-chain processing in decentralized systems",2026,2
+"forward","https://openalex.org/W7161962880","https://doi.org/10.26438/ijcse.v14i4.7348","A Digital Twin–Driven Framework for Enhancing Cybersecurity in Embedded and IoT Systems",2026,2
+"forward","https://openalex.org/W4416022010","https://doi.org/10.1007/978-3-032-10347-5_13","Leveraging Digital Twins for Proactive Ransomware Mitigation in IoT Ecosystems",2025,2
+"forward","https://openalex.org/W7125477057","https://doi.org/10.1109/icces67310.2025.11337219","IoT and AI-Enhanced Digital Twin for Smart City Disaster Resilience and Resource Optimization",2025,2
+"forward","https://openalex.org/W7143399162","https://doi.org/10.23919/chain.2026.000004","Robotic Digital Twin: A Lifecycle Perspective from Design to Application and Maintenance—A Review",2026,2
+"forward","https://openalex.org/W7151973904","https://doi.org/10.1016/j.cep.2026.110805","Digital twin-assisted next-generation ceramic membranes for sustainable heavy metal remediation",2026,2
+"forward","https://openalex.org/W7154740467","https://doi.org/10.1007/s00170-026-18091-9","ACL-DT: adaptive continuous learning digital twin framework for resilient manufacturing",2026,2
+"forward","https://openalex.org/W7206156517","https://doi.org/10.1109/noms69089.2026.11668242","Predict First, Sync When Needed: A Risk-Aware Approach to Adaptive Digital Twin Synchronization Under Bandwidth Constraints",2026,2
+"forward","https://openalex.org/W4416980979","https://doi.org/10.1007/978-981-95-3658-0_88","Human-Centered Digital Twins",2025,2
+"forward","https://openalex.org/W7172346177","https://doi.org/10.1007/s11831-026-10758-6","Digital Twin Engineering with Physics-Informed Neural Networks: State of the Art and Open Challenges",2026,2
+"forward","https://openalex.org/W7117999898","https://doi.org/10.3390/machines14010061","A Framework for Anomaly Detection and Evaluation of Rotating Machinery Based on Data-Accumulation-Aware Generative Adversarial Networks and Similarity Estimation",2026,2
+"forward","https://openalex.org/W7163896267","https://doi.org/10.1016/j.compind.2026.104502","Spatiotemporal collaborative digital twin structural health monitoring based on dynamic multi-fidelity models",2026,2
+"forward","https://openalex.org/W4394830110","https://doi.org/10.1109/phm-hangzhou58797.2023.10482702","A Deep Generative Digital Twin for Vehicle Steering System Health Monitoring with Limited Healthy Monitoring Samples*",2023,2
+"forward","https://openalex.org/W7128903561","https://doi.org/10.1049/cit2.70110","AI‐Powered Anomaly Detection for Secure Internet of Things (IoT): Optimising XGBoost and Deep Learning With Bayesian Optimisation",2026,2
+"forward","https://openalex.org/W4402204328","https://doi.org/10.2139/ssrn.4945051","Time Series Forecasting for Multidimensional Telemetry Data Using Gan and Bilstm in a Digital Twin",2024,2
+"forward","https://openalex.org/W4407457028","https://doi.org/10.1109/cac63892.2024.10865768","Digital Twin Enhanced Anomaly Localization for Industrial Cyber-Physical Systems",2024,2
+"forward","https://openalex.org/W4388115999","https://doi.org/10.36001/phmconf.2023.v15i1.3496","Energy Consumption Auditing Anomaly Detection System of Robotic Manipulators based on a Generative Adversarial Network",2023,2
+"forward","https://openalex.org/W4391129298","https://doi.org/10.1109/ictc58733.2023.10393346","Towards Temporal Dependency Identification based on Multivariate Time Series IIoT Data",2023,2
+"forward","https://openalex.org/W4403864066","https://doi.org/10.23919/annsim61499.2024.10732193","Review on Digital Twin Modelling Applications To Support Human-Centricity in Manufacturing",2024,2
+"forward","https://openalex.org/W4391382426","https://doi.org/10.1109/wsc60868.2023.10408496","Digital Twin Architecture for a Flow Shop Assembly System",2023,2
+"forward","https://openalex.org/W4402475746","https://doi.org/10.1109/isci62787.2024.10667942","A Review of Integrating Digital Twin Technology to Integrated Software Change Control Management: Six Sigma Practice and Approach",2024,2
+"forward","https://openalex.org/W7133486539","https://doi.org/10.29296/25877305-2026-02-06","Study of the characteristics of real-time prediction of patient parameters using digital twins",2026,1
+"forward","https://openalex.org/W7163921943","https://doi.org/10.1109/icciaa68481.2026.11543741","AI-Driven Digital Twins in the Pharmaceutical Industry: Model-Informed Manufacturing, Quality, and Regulatory Decision-Making",2026,1
+"forward","https://openalex.org/W7168272211","https://doi.org/10.1007/s00170-026-18674-6","XAI-PdMNet-Bench: an explainable generative AI framework for leakage-safe predictive maintenance in industry 5.0 manufacturing",2026,1
+"forward","https://openalex.org/W7168362554","https://doi.org/10.1007/s41060-026-01200-y","A systematic literature review on the integration of artificial intelligence in digital twins for robotic fault diagnosis",2026,1
+"forward","https://openalex.org/W7168403092","https://doi.org/10.1080/10589759.2026.2702516","Digital twin-driven bearing fault diagnosis framework for incomplete fault data scenarios",2026,1
+"forward","https://openalex.org/W7211895244","https://doi.org/10.1109/jiot.2026.3731192","AI-Integrated Digital Twins for IoT-Based Structural Health Monitoring: Emerging Trends and Future Research Directions",2026,1
+"forward","https://openalex.org/W7212114144","https://doi.org/10.3390/app16189001","Agentic AI-Enabled Digital Twins for Intelligent Non-Destructive Testing of 3D-Printed Rehabilitation Equipment—A Narrative Review",2026,1
+"forward","https://openalex.org/W7212270436","https://doi.org/10.1080/00207543.2026.2732141","Operationalising cognitive digital twins through a cognitive-function framework and GenAI tools",2026,1
+"forward","https://openalex.org/W7222917049","https://doi.org/10.3390/a19100896","Technological Advancements and Barriers in Adopting Digital Twins for Supply Chain Management",2026,1
+"forward","https://openalex.org/W4409771203","https://doi.org/10.3390/app15094706","A Novel Reconstruction Method for Irregularly Sampled Observation Sequences for Digital Twin",2025,1
+"forward","https://openalex.org/W7118578403","https://doi.org/10.21203/rs.3.rs-8084179/v1","Hybridization inspired solution to the prior of fault types problem in digital twin",2026,1
+"forward","https://openalex.org/W7151372700","https://doi.org/10.1088/2631-8695/ae5c60","Digital twin-driven subdomain adaptive fault diagnosis method for imbalanced data in rolling bearings",2026,1
+"forward","https://openalex.org/W7163757410","https://doi.org/10.1016/j.ymssp.2026.114527","A physics-guided evolutionary digital twin for progressive fault diagnosis in T0 neutron choppers",2026,1
+"forward","https://openalex.org/W7166576829","https://doi.org/10.1109/isctis70043.2026.11571843","Digital Twin Assisted High Quality Fault Data Generation and Diagnosis for Rolling Bearings",2026,1
+"forward","https://openalex.org/W7204156043","https://doi.org/10.1109/jiot.2026.3727196","Generative Digital Twin-Enabled Prognostics and Health Management: A Systematic Review of Concepts, Architectures, and Key Technologies",2026,1
+"forward","https://openalex.org/W4414699606","https://doi.org/10.1177/10775463251383581","Real-time update and prediction of local defect crack size in rolling bearings based on digital twin",2025,1
+"forward","https://openalex.org/W7116726745","https://doi.org/10.1109/jsen.2025.3644934","An Enhanced Digital Twin-Driven Fault Diagnosis Approach Based on Deep Multimodal Information Fusion for Marine Machinery",2025,1
+"forward","https://openalex.org/W4415991043","https://doi.org/10.1109/infocom59046.2026.11571489","A Combined Push-Pull Access Framework for Digital Twin Alignment and Anomaly Reporting",2026,1
+"forward","https://openalex.org/W4416335915","https://doi.org/10.1016/j.infsof.2026.108133","Architecting software monitors for control-flow anomaly detection through large language models and conformance checking",2026,1
+"forward","https://openalex.org/W7130655322","https://doi.org/10.1007/978-981-96-9494-5_15","Intelligent Anomaly Detection with Federated Learning and Digital Twin",2026,1
+"forward","https://openalex.org/W7164138471","https://doi.org/10.1108/rs-02-2026-0013","Digital twin technology in railway infrastructure",2026,1
+"forward","https://openalex.org/W7166735839","https://doi.org/10.3390/fi18070347","Toward Secure Software-Defined Industrial Networks Through Asset Administration Shell Digital Twins",2026,1
+"forward","https://openalex.org/W7223956599","https://doi.org/10.1016/j.iot.2026.102150","The Cyprus Digital Twin architecture for resilient smart cities and critical infrastructure systems",2026,1
+"forward","https://openalex.org/W4411293091","https://doi.org/10.1007/978-3-031-94931-9_14","A Meta-model for Integrating Explainable Forecasting with Digital Twins",2025,1
+"forward","https://openalex.org/W7162654407","https://doi.org/10.26565/2304-6201-2025-68-02","Digital Twin Development for the Heat Transfer Process under Conceptual Uncertainty",2025,1
+"forward","https://openalex.org/W4407640625","https://doi.org/10.15421/322419","Development of heat consumption digital twin for cyber-physical systems under conceptual uncertainty",2024,1
+"forward","https://openalex.org/W4408862366","https://doi.org/10.1109/gcet64327.2024.10934486","An Integrated Edge Computing Framework for Enhancing Cyber-Physical System Security through Network Traffic Anomaly Detection in Industrial IoT",2024,1
+"forward","https://openalex.org/W7204224810","https://doi.org/10.1016/j.petsci.2026.08.029","Open-world anomaly detection for oil-well production systems under evolving operating conditions",2026,1
+"forward","https://openalex.org/W7215061336","https://doi.org/10.3390/machines14101126","Experimentally Validated Adaptive Digital Twin for AI-Driven Fault Diagnosis and Predictive Health Monitoring of Multi-Machine Electric Drive Systems",2026,1
+"forward","https://openalex.org/W7172396632","https://doi.org/10.55640/ijcsis/volume11issue07-01","Generative Artificial Intelligence for Automated Scientific Literature Analysis: A Review",2026,1
+"forward","https://openalex.org/W7217796113",NA,"Generative Artificial Intelligence and Digital Twin Ecosystems: A Standardization-Aligned Framework for Precision Healthcare and Industrial Cyber-Physical Resilience",2026,1
+"forward","https://openalex.org/W7203787859","https://doi.org/10.1109/icetm68138.2026.11648115","Causal Structuring of Energy-Efficient Edge Intelligence for IIoT Anomaly Detection: A Multi-Method Decision Modeling Approach",2026,1
+"forward","https://openalex.org/W7154290506","https://doi.org/10.1177/09544062261433058","Exploring Digital Twin Technology in turbomachinery: A review",2026,1
+"forward","https://openalex.org/W7155350737","https://doi.org/10.1016/j.ast.2026.112438","A shared-latent probabilistic digital twin for BLI fan-blade forced response with physics-anchored stress fields",2026,1
+"forward","https://openalex.org/W7162187085","https://doi.org/10.1016/j.rcim.2026.103343","Geometric digital twin: A digital and intelligent model for aero-engine assembly accuracy prediction",2026,1
+"forward","https://openalex.org/W7164901971","https://doi.org/10.1007/s10973-026-15744-5","Comprehensive analysis of turboprop engine performance across various flight conditions with exhaust gas temperature fluctuations using digital twin technology",2026,1
+"forward","https://openalex.org/W7151623706","https://doi.org/10.14801/jkiit.2026.24.3.69","Context-Aware Security Robot System for Dangerous Person Discrimination with Digital Twin Integration",2026,1
+"forward","https://openalex.org/W7162438024","https://doi.org/10.3390/computers15060340","Benchmarking and Cross-Dataset Evaluation of AI-Based Intrusion Detection Systems for Smart City IoT Networks",2026,1
+"forward","https://openalex.org/W4416341318","https://doi.org/10.20944/preprints202511.1203.v1","Cyber Security Education by integrating Digital Twins and Generative AI",2025,1
+"forward","https://openalex.org/W4411951673","https://doi.org/10.1007/978-3-031-97573-8_3","Leveraging Graph Digital Twin for Fault Detection and Improved Power Grid Stability in Smart Cities",2025,1
+"forward","https://openalex.org/W4415701484","https://doi.org/10.1080/00051144.2025.2572148","FEDTWIN – trustworthy digital twin as a service for visually impaired",2025,1
+"forward","https://openalex.org/W7165768002","https://doi.org/10.3389/friot.2026.1870191","The emerging role of digital twin technologies in computer engineering research: a systematic literature review",2026,1
+"forward","https://openalex.org/W7204868861","https://doi.org/10.1016/j.comnet.2026.112718","Adaptive Digital Twin synchronization under bandwidth constraints: A quantile forecasting and Kullback–Leibler divergence approach",2026,1
+"forward","https://openalex.org/W7164889179","https://doi.org/10.1007/s44291-026-00241-8","Physics informed digital twin approach for real time predictive maintenance of collaborative robotic arms",2026,1
+"forward","https://openalex.org/W7196941684","https://doi.org/10.1109/tmc.2026.3721697","Diffusion-Based Latency-Sensitive Task Scheduling for Generative Digital Twins in Industrial Internet of Things",2026,1
+"forward","https://openalex.org/W4412706708","https://doi.org/10.1007/978-3-031-99568-2_29","Towards a New Categorization of Models for Multivariate Time Series Anomaly Detection",2025,1
+"forward","https://openalex.org/W4403216403","https://doi.org/10.35199/norddesign2024.39","Engineering Activities in Digital Twins: A Literature Review",2024,1
+"forward","https://openalex.org/W7168571630","https://doi.org/10.3390/app16147129","Temporal Fidelity Assessment of a PLC-Mediated Digital Twin for Takt-Time Estimation in Manual Disassembly and Parts Sorting",2026,1
+"forward","https://openalex.org/W4409490429","https://doi.org/10.1088/2631-8695/adcdc4","Research on control system of aircraft structural component measurement equipment based on digital twins",2025,1
+"forward","https://openalex.org/W4413997998","https://doi.org/10.5851/fl.2500022","The role and potential of generative AI in meat processing technology innovation",2026,0
+"forward","https://openalex.org/W4416995389","https://doi.org/10.4018/979-8-3373-4287-0.ch013","Integrating Generative AI and Digital Twin Technologies for Smart Fabrication and Autonomous Manufacturing Workflows",2025,0
+"forward","https://openalex.org/W7116962422","https://doi.org/10.1109/etncc66224.2025.11299652","Synthetic Data-Driven Anomaly Detection for Safety-Critical Green Hydrogen Systems",2025,0
+"forward","https://openalex.org/W7126432180","https://doi.org/10.1007/978-3-032-14489-8_6","Use of Generative AI in Logistics – Case Study of Croatia",2026,0
+"forward","https://openalex.org/W7129262192","https://doi.org/10.1109/incemic68930.2025.11386184","A Hybrid Deep Learning Framework for Real-Time Anomaly Detection and Source Classification of Conducted EMI in Electric Vehicle Inverters",2025,0
+"forward","https://openalex.org/W7131289715","https://doi.org/10.2139/ssrn.6298524","Digital twin framework-based LED lamps fault diagnosis using CNN-BiLSTM algorithm",2026,0
+"forward","https://openalex.org/W7134263358","https://doi.org/10.1007/978-3-032-01194-7_23","Advancing Thermal Control in Machine Tools: The Role of Digital Twins",2026,0
+"forward","https://openalex.org/W7158729080","https://doi.org/10.70675/0529d300z0057z4062z832cz9fb81f1174eb","Towards cognitive interoperability : cognitive digital twin and cognitive architecture for Human-CPS collaboration",2026,0
+"forward","https://openalex.org/W7160307329","https://doi.org/10.1007/978-981-95-3019-9_50","Exploration of Digital Twin Technology for Aircraft System Based on Multi-element Model",2026,0
+"forward","https://openalex.org/W7160762269","https://doi.org/10.31436/iiumej.v27i2.4061","Generative AI Models: A Comparison of Application Analysis on Web AI-Based Decision Support Systems for Satellite Anomaly Identification",2026,0
+"forward","https://openalex.org/W7163871039","https://doi.org/10.1109/iraset68627.2026.11538811","Integration of Generative AI and Digital Twins In Disaster Mitigation and Planning: A Meta-Analysis",2026,0
+"forward","https://openalex.org/W7164491984","https://doi.org/10.1016/b978-0-443-43896-7.00016-9","Security risks and privacy challenges in digital twins",2026,0
+"forward","https://openalex.org/W7164544325","https://doi.org/10.1016/b978-0-443-43896-7.00010-8","Ethical considerations and challenges of artificial intelligence in digital twins",2026,0
+"forward","https://openalex.org/W7165375385","https://doi.org/10.1061/jcemd4.coeng-18621","Data-Driven Real-Time Digital Twin Framework for Tunnel Boring Machine Monitoring",2026,0
+"forward","https://openalex.org/W7167225524","https://doi.org/10.1007/978-981-92-1726-7_37","From Fragmentation to Integration: A Bibliometric Analysis of Generative AI Applications in Quality Management",2026,0
+"forward","https://openalex.org/W7167706943","https://doi.org/10.70063/techcompinnovations.v3i1.182","Machine Learning-Enabled Digital Twin Framework for Predictive Intelligence in Smart Mechanical Systems",2026,0
+"forward","https://openalex.org/W7168389409","https://doi.org/10.1109/iccworkshops63917.2026.11586654","Synthetic Graph Data Augmentation for Generative Digital Twins",2026,0
+"forward","https://openalex.org/W7168813782","https://doi.org/10.1080/10686967.2026.2696226","Exploring the role of generative artificial intelligence in quality management: A comprehensive bibliometric and thematic analysis and conceptual framework",2026,0
+"forward","https://openalex.org/W7169832497","https://doi.org/10.29354/diag/225499","Cross-domain diagnosis model for early fault of wind turbine drive system based on digital twin and federated learning",2026,0
+"forward","https://openalex.org/W7172530551","https://doi.org/10.21203/rs.3.rs-10590522/v1","Generative AI and Digital Twin Integration for Predictive Maintenance in Industry 5.0 Manufacturing Systems: A Systematic Literature Review and Future Research Framework",2026,0
+"forward","https://openalex.org/W7202029584","https://doi.org/10.1080/27525783.2026.2694918","A framework for selecting large infrastructure projects for digital twin adoption",2026,0
+"forward","https://openalex.org/W7202357366","https://doi.org/10.1007/978-3-032-28616-1_25","A Generative Framework for Supply Chain Digital Twins: Simulating and Optimizing Logistics Scenarios Using AI-Generated Data and Rules",2026,0
+"forward","https://openalex.org/W7204774261","https://doi.org/10.1016/j.jii.2026.101194","Proactive diffusion-based latency-sensitive task scheduling for generative digital twins in cyber–physical production systems",2026,0
+"forward","https://openalex.org/W7211948099","https://doi.org/10.18623/rvd.v23.8278","GENERATIVE ARTIFICIAL INTELLIGENCE FOR SMART MANUFACTURING: FROM PROCESS OPTIMIZATION TO AUTONOMOUS INDUSTRIAL DECISION-MAKING",2026,0
+"forward","https://openalex.org/W7218047924",NA,"Generative Diffusion Model-Driven Autonomous Systems: A Framework for Scalable Engineering Management",2025,0
+"forward","https://openalex.org/W7220696327","https://doi.org/10.1109/aic70896.2026.11716794","A Reliability-Aware Digital Twin Reference Architecture for Industry 5.0 Microservice-Based Smart Manufacturing Systems",2026,0
+"forward","https://openalex.org/W7221282839",NA,"Digital Twin Technology for Predictive Maintenance in Industrial Systems",2025,0
+"forward","https://openalex.org/W7224991485","https://doi.org/10.24874/pes08.03.001","DIGITAL TWIN MODELS FOR PREDICTIVE MAINTENANCE OF MEDICAL EQUIPMENT",2026,0
+"forward","https://openalex.org/W7225266437","https://doi.org/10.48550/arxiv.2611.04269","Integrating Machine Learning and Uncertainty Quantification for Real-Time Decision-Making in Digital Twins: A System-Centric Review and Perspective",2026,0
+"forward","https://openalex.org/W7225801426","https://doi.org/10.1108/jqme-01-2026-0019","A review of predictive maintenance strategies for Industry 5.0: AI, digital twins and human–machine collaboration",2026,0
+"forward","https://openalex.org/W7236826335","https://doi.org/10.1108/fs-01-2026-0027","An examination of the benefits, challenges and critical success factors of generative AI in the agri-food supply chain",2026,0
+"forward","https://openalex.org/W7240087403","https://doi.org/10.1016/j.array.2026.101512","Towards sustainable industrial IoT: Real-time ESG risk assessment using Digital Twin and AI-based analytics",2026,0
+"forward","https://openalex.org/W7240252375","https://doi.org/10.3390/app162311794","AI-Driven Digital Twins and Cyber-Physical Systems 2.0 for Human–Robot Collaboration in Industry 5.0 and Beyond: A Narrative Review",2026,0
+"forward","https://openalex.org/W7124136527","https://doi.org/10.1109/auteee67053.2025.11322270","A WGAN-CT-DT Data Augmentation Method for Small-Sample Bearing Fault Diagnosis Based on Digital Twins",2025,0
+"forward","https://openalex.org/W7160240828","https://doi.org/10.3390/machines14050480","FMEA-Guided Selective Multi-Fidelity Modeling for Computationally Efficient Digital Twin-Based Fault Detection",2026,0
+"forward","https://openalex.org/W7164916128","https://doi.org/10.1080/17445302.2026.2684687","A review of digital twin methods and applications for bearings under marine operating constraints",2026,0
+"forward","https://openalex.org/W7165959987","https://doi.org/10.2139/ssrn.6999376","A high-fidelity dynamic digital twin modeling method for rolling bearings using inverse parameter identification with an improved Egret Swarm Optimization algorithm",2026,0
+"forward","https://openalex.org/W7167789065","https://doi.org/10.1109/jsen.2026.3709338","A Time-Frequency Aware Residual GAN Based on Dynamic Physical Models for Bearing Digital Twin Modeling",2026,0
+"forward","https://openalex.org/W7168139302","https://doi.org/10.1088/1361-6501/ae89d4","A multi-stage digital twin model for lifecycle performance degradation modeling of rolling bearings",2026,0
+"forward","https://openalex.org/W7203663557","https://doi.org/10.2139/ssrn.7309075","DDAMCBN: a digital twin-driven bearing intelligent fault diagnosis framework with noise-adaptive virtual-real fusion and dual-alignment domain adaptation",2026,0
+"forward","https://openalex.org/W7204912947","https://doi.org/10.3390/act15090468","Digital Twins for Metal-Cutting Machine Tools: A Systematic Review",2026,0
+"forward","https://openalex.org/W7221534487","https://doi.org/10.2139/ssrn.7601399","A bio-inspired framework for overcoming prior fault type dependence in digital twin-based bearing fault diagnosis",2026,0
+"forward","https://openalex.org/W7225115705","https://doi.org/10.1177/14759217261499614","DSWT-GAN: A dual-stream Wasserstein transformer generative adversarial network for composite fault data augmentation of aero-engine gas path",2026,0
+"forward","https://openalex.org/W7237062291","https://doi.org/10.1016/j.rineng.2026.114047","Digital twin-assisted bearing fault diagnosis using CNN-LSTM learning",2026,0
+"forward","https://openalex.org/W7241660580","https://doi.org/10.1016/j.oceaneng.2026.129609","A digital twin-assisted multi-fidelity generative fault diagnosis approach for ship propulsion shafting",2026,0
+"forward","https://openalex.org/W4416067821","https://doi.org/10.31449/inf.v49i7.9269","Anomaly Detection in IoT using Enhanced K-means, AGNES Clustering, and Echo State Networks",2025,0
+"forward","https://openalex.org/W7136604422","https://doi.org/10.1109/phm-xian66756.2025.11427425","Digital Twin-Driven Anomaly Detection for Permanent Magnet Synchronous Motors",2025,0
+"forward","https://openalex.org/W7161851390","https://doi.org/10.1007/978-3-032-22908-3_10","Digital Twin-Assisted PVSNs for Next-Generation Automated Solutions: A Technical Survey",2026,0
+"forward","https://openalex.org/W7167890796","https://doi.org/10.1109/cicn70047.2026.11594171","Software-Defined and Virtualized Iot Intrusion Detection in Data Center: a Digital Twin Using 5G Edge Computing and NFV-Orchestrated Zigbee Wireless Sensor Networks",2026,0
+"forward","https://openalex.org/W7169021460","https://doi.org/10.1109/netsoft70012.2026.11603531","Cybersecurity in IoT-to-Cloud Applications Using Service–Oriented Digital Twin Approach and Toolbox",2026,0
+"forward","https://openalex.org/W7171490128","https://doi.org/10.1109/conit69683.2026.11621740","Safety-Constrained Multimodal Digital Twins for Zero-Defect Industrial Workcells",2026,0
+"forward","https://openalex.org/W7172208804","https://doi.org/10.1016/j.ijcip.2026.100877","Improved spatio-temporal feature fusion-based anomaly detection in industrial digital twins",2026,0
+"forward","https://openalex.org/W7201859627","https://doi.org/10.1016/j.comcom.2026.108632","A novel architecture for ensuring the reliability of digital twins using streaming IoT data: A smart building case study",2026,0
+"forward","https://openalex.org/W7211966840","https://doi.org/10.1109/ticps.2026.3732274","A Lightweight Cognitive Digital Twin for Fault-Aware Control of Cyber–Physical Systems: Stochastic Modeling, Anomaly Detection, and Experimental Validation",2026,0
+"forward","https://openalex.org/W7214649834","https://doi.org/10.1007/978-3-032-14099-9_15","AI-Powered Digital Twins with Bio-sensory Feedback for Enhanced Predictive Security in Cyber-physical System",2026,0
+"forward","https://openalex.org/W7221547706","https://doi.org/10.1109/jiot.2026.3742557","Collaborative Digital Twin Model Generation in IoT Networks: A Multitask Model-Agnostic Meta-Learning-Based Scheme With Task Grouping",2026,0
+"forward","https://openalex.org/W7223366438","https://doi.org/10.1038/s41598-026-73859-z","Optimized deep learning based digital twin architecture for system management in heterogeneous IoT system",2026,0
+"forward","https://openalex.org/W7236891162",NA,"Unsupervised Anomaly Detection for Digital Twins",2025,0
+"forward","https://openalex.org/W7237272696","https://doi.org/10.1109/cloudcom71355.2026.00057","Physics-Constrained Federated Autoencoders for Anomaly Detection at the EV Charging Edge",2026,0
+"forward","https://openalex.org/W7242460588","https://doi.org/10.33093/ijoras.2026.8.3.12","AgentTwinGuard: An Agentic AI-Driven Digital Twin Framework for Predictive Cyber Defense and Autonomous Edge Intelligence",2026,0
+"forward","https://openalex.org/W7248866417","https://doi.org/10.1016/j.jii.2026.101258","Digital Twin-Enabled Predictive Maintenance in IoT Environments: A Systematic Literature Review of Architectures, Methodologies, and Task Coverage (2020–2026)",2026,0
+"forward","https://openalex.org/W7167480910","https://doi.org/10.1016/j.ymssp.2026.114641","Digital twin assisted surface roughness prediction in milling processes",2026,0
+"forward","https://openalex.org/W7234387234","https://doi.org/10.1016/j.mechmachtheory.2026.106686","Digital twin modeling for time-varying tooth contact state assessment and prediction using ease-off methodology for bevel gear transmission",2026,0
+"forward","https://openalex.org/W7154961657","https://doi.org/10.1109/jiot.2026.3685299","Digital Twin Migration Based on Multiagent Reinforcement Learning in Mobile Edge Networks",2026,0
+"forward","https://openalex.org/W7166870099","https://doi.org/10.64917/ircee.v13.i05.a05","Synthesizing Generative Artificial Intelligence And Digital Twin Architectures: A Standardization-Aligned Framework For Cyber-Physical System Resilience",2026,0
+"forward","https://openalex.org/W7201992227","https://doi.org/10.1016/j.rser.2026.117389","Intelligent and secure digital grids: A review of artificial intelligence, digital twins, and cyber-physical security for grid-forming inverters in 100% renewable power systems",2026,0
+"forward","https://openalex.org/W7215161772",NA,"A Standardization-Driven Study of Generative AI Sensor Fusion in Secure Digital Twin–Based Cyber-Physical Systems",2026,0
+"forward","https://openalex.org/W7215403497",NA,"Toward Intelligent Digital Twin Ecosystems: Integrating Cyber-Physical Systems, Internet of Things, and Generative AI Sensor Fusion for Secure and Resilient Industry 4.0 Architectures",2026,0
+"forward","https://openalex.org/W7215420688",NA,"Generative Artificial Intelligence–Driven Sensor Fusion Architectures For Secure Digital Twin Ecosystems In Cyber-Physical Healthcare And Environmental Monitoring Systems",2026,0
+"forward","https://openalex.org/W7216736951",NA,"Architectural Synergies: Integrating Blockchain, Fog Computing, And Generative Intelligence for Secure Digital Twin Ecosystems in Cyber-Physical Systems",2026,0
+"forward","https://openalex.org/W7216801636",NA,"Synchronized Realities: A Framework for Secure, Generative Digital Twin Ecosystems in Next-Generation Healthcare",2026,0
+"forward","https://openalex.org/W7216919786",NA,"Advanced AI-Driven Human Digital Twin Architectures Combining Smart Iot Networks And Cyber-Physical Intelligence For Personalized Medicine And Adaptive Rehabilitation Analytics",2026,0
+"forward","https://openalex.org/W7217176785",NA,"Architecting Trust in The Age of Digital Twins: A Unified Framework for Cybersecurity, Blockchain Integration, And Predictive Healthcare Analytics",2026,0
+"forward","https://openalex.org/W7217522929",NA,"A Hybrid Architectural Model Integrating Blockchain Security, Fog Computing, And Generative Intelligence For Resilient Cyber-Physical Digital Twin Systems",2026,0
+"forward","https://openalex.org/W7218050936",NA,"Standardization-Aligned Generative AI Sensor Fusion For Secure Digital Twin Ecosystems In Manufacturing And Healthcare Cyber-Physical Systems",2026,0
+"forward","https://openalex.org/W7218150846",NA,"Generative AI Driven Sensor Fusion for Secure Digital Twin Ecosystems in Cyber Physical and Autonomous Delivery Systems",2026,0
+"forward","https://openalex.org/W7219980413",NA,"Secure And Standardized Generative Artificial Intelligence Sensor Fusion For Resilient Digital Twin–Enabled Cyber-Physical Systems",2026,0
+"forward","https://openalex.org/W7220101274",NA,"Advanced Intelligent Digital Twin Architectures for Industry 4.0 Using AI-Based Sensor Fusion and Cyber-Physical IoT Systems",2026,0
+"forward","https://openalex.org/W7220336430",NA,"Advanced Secure System Architectures Combining Cyber-Physical Intelligence and Digital Twin Technologies for Healthcare and Biopharma Optimization",2026,0
+"forward","https://openalex.org/W7234423853","https://doi.org/10.1016/j.rineng.2026.114240","Numerical–physical convergence in additive manufacturing: A five-stage framework integrating physics-informed digital twins, AI-driven digital threads, and autonomous manufacturing—Advances and future perspectives",2026,0
+"forward","https://openalex.org/W7221815166","https://doi.org/10.1038/s41598-026-70891-x","Attention-based and contrastive deep learning models for real-time anomaly detection in Edge-IIoT networks",2026,0
+"forward","https://openalex.org/W7237176872","https://doi.org/10.1007/s10791-026-10851-1","Privacy-preserving federated digital twin-assisted edge healthcare monitoring",2026,0
+"forward","https://openalex.org/W7247561244","https://doi.org/10.1007/s43926-026-00573-7","Adaptive AI-driven privacy-preserving framework with generative adversarial defense for secure photonic biosensor networks",2026,0
+"forward","https://openalex.org/W4400533431","https://doi.org/10.1117/12.3034780","Design and application of the gas turbine performance monitoring system based on digital twins",2024,0
+"forward","https://openalex.org/W4415715709","https://doi.org/10.2139/ssrn.5683664","Machine Learning-Driven Digital Twin and Optimization of Sustainable Natural Gas Transmission",2025,0
+"forward","https://openalex.org/W7135412218","https://doi.org/10.1061/jcemd4.coeng-16953","Digital Twin for Autonomous Operation of Earthmoving Equipment",2026,0
+"forward","https://openalex.org/W7170829500","https://doi.org/10.2139/ssrn.7174534","A Physics-Informed Data-Driven Method for Aeroengine Performance Digital Twin Modeling",2026,0
+"forward","https://openalex.org/W7171729428","https://doi.org/10.1007/s40747-026-02417-x","Sample-aware regression with selective generative augmentation and graph learning for aircraft engine weight prediction under data scarcity",2026,0
+"forward","https://openalex.org/W7213643484","https://doi.org/10.2139/ssrn.7488607","AI-Enabled Digital Twins for Aerospace Systems: Architectures, Applications, Challenges, and Future Research Directions",2026,0
+"forward","https://openalex.org/W7223098520","https://doi.org/10.1016/j.energy.2026.142776","Physics-informed circumferential graph variational autoencoder for exhaust gas temperature anomaly detection in gas turbines",2026,0
+"forward","https://openalex.org/W7241620711","https://doi.org/10.1016/j.ast.2026.114386","Physics-informed representation learning with dual experts for aero-engine digital twins under heterogeneous operating regimes",2026,0
+"forward","https://openalex.org/W4416341614","https://doi.org/10.1109/ic_aset65966.2025.11231861","Cybersecurity Framework for ICS: Integrating Digital Twins and Machine Learning Approaches",2025,0
+"forward","https://openalex.org/W7140118035","https://doi.org/10.1109/iconscept66142.2025.11436605","Adaptive Edge Intrusion Prevention via Quantum Neural Networks and Digital Twin Simulation",2025,0
+"forward","https://openalex.org/W7154586638","https://doi.org/10.1109/imc-ssgp67001.2025.11474060","Using Digital Twins to Improve the Security of IoT Systems",2025,0
+"forward","https://openalex.org/W7162772759","https://doi.org/10.1016/b978-0-443-45573-5.00032-x","Enhancing Internet of Things security through artificial intelligence and digital twins",2026,0
+"forward","https://openalex.org/W7208721158","https://doi.org/10.3390/s26175632","EdgeTwin-DRL: Real-Time Counter-UAS Detection and Response Optimization Using Edge-Assisted Digital Twins and Multi-Agent Deep Reinforcement Learning",2026,0
+"forward","https://openalex.org/W7213505546","https://doi.org/10.1109/icesc70182.2026.11687258","Autonomous Digital Twin Framework for Predictive Cyber Defense in Edge-IoT Networks",2026,0
+"forward","https://openalex.org/W7216413242","https://doi.org/10.1007/978-3-032-20631-2_6","Architecting Cyber Digital Twins for Attack Detection: An Urban Mobility Case Study",2026,0
+"forward","https://openalex.org/W7222762532","https://doi.org/10.22266/ijies2026.1130.71","A Literature-calibrated Digital Twin-inspired Framework for Secure and Predictable IoT Smart Homes",2026,0
+"forward","https://openalex.org/W7223106119","https://doi.org/10.48550/arxiv.2610.28430","A Digital Twin to Improve Cyber-Social Impact",2026,0
+"forward","https://openalex.org/W7223700218","https://doi.org/10.32689/maup.it.2026.2.6","A COMPROMISE-TOLERANT CROSS-LAYER RESILIENCE CONTROLLER ARCHITECTURE AND AN EQUAL-BUDGET BENCHMARK FOR PROGRAMMABLE NETWORKS",2026,0
+"forward","https://openalex.org/W7238736986","https://doi.org/10.3390/s26237366","Blockchain-Enabled IoT Sensing and Agentic AI for Building Damage Assessment and Rescue Planning: A Proposed Laboratory Experiment with Software Benchmarks and Digital-Twin Pipeline Verification",2026,0
+"forward","https://openalex.org/W7239347778","https://doi.org/10.20535/tacs.2664-29132026.3.369733","Evidence-Guided Temporal Hypergraph Digital Twin for Cascade-Aware Cyber Resilience of Smart-Region Critical Infrastructure",2026,0
+"forward","https://openalex.org/W7240044289","https://doi.org/10.25019/fny7bn50","AI-driven cyber-resilience framework for smart city infrastructure: integrating IoT, predictive analytics and digital twin governance",2026,0
+"forward","https://openalex.org/W7247723509","https://doi.org/10.58346/jowua.2026.i3.187","Deep Learning-Assisted Reinforcement Learning for Predictive Threat Anticipation and Response in a Cognitive Digital Twin of a Hospital Server",2026,0
+"forward","https://openalex.org/W4405314687","https://doi.org/10.1007/978-981-96-0840-9_28","Adaptive Plug-and-Play Framework for Time Series Anomaly Detection with Temporal Drift",2024,0
+"forward","https://openalex.org/W7126392661","https://doi.org/10.1117/12.3089007","Design and implementation of digital twins for laboratory systems based on motion capture",2026,0
+"forward","https://openalex.org/W7164128918","https://doi.org/10.4018/979-8-2600-1674-9.ch002","Conceptual Foundations of Self-Adaptive Learning Systems With Digital Twin Integration",2026,0
+"forward","https://openalex.org/W7164478983","https://doi.org/10.1016/b978-0-443-43896-7.00025-x","Edge computing for digital twins",2026,0
+"forward","https://openalex.org/W7166396434","https://doi.org/10.1016/j.future.2026.108674","Digital Twin Aggregates for adaptive MLOps retraining policies in healthcare",2026,0
+"forward","https://openalex.org/W7172486045","https://doi.org/10.1109/access.2026.3720702","Adaptive Online-Learning Digital Twin for Edge-Based Prediction of Process Stability in Thin-Wall Machining",2026,0
+"forward","https://openalex.org/W7213252558","https://doi.org/10.2139/ssrn.7471139","Adaptive Digital Twin-enabled Decision Support for Building-Water Management",2026,0
+"forward","https://openalex.org/W7214590897","https://doi.org/10.3390/data11100251","Diabetes-QMS Benchmark: A Multi-Level Industrial Dataset for Temporal Quality Monitoring and Calibration in Glucose and HbA1c Diagnostic-Device Manufacturing",2026,0
+"forward","https://openalex.org/W7220369781","https://doi.org/10.1145/3837062.3841569","A System-Level Perspective on Drift in Digital Twins",2026,0
+"forward","https://openalex.org/W7239842699","https://doi.org/10.1016/j.asoc.2026.116945","NS-DIEF: A neural-symbolic dynamic inference evolutionary framework for cognitive digital twins",2026,0
+"forward","https://openalex.org/W7240552467","https://doi.org/10.33971/ijmrai.2.2.6","From Beamforming to Behavior: PHY-Assisted Continuous Anomaly Scoring for Zero-Trust IIoT Security in Oilfield Networks",2026,0
+"forward","https://openalex.org/W7167728385","https://doi.org/10.1108/jimse-04-2026-0016","Genetic algorithm–optimized loss balancing in physics-informed neural networks for manufacturing digital twin applications",2026,0
+"forward","https://openalex.org/W7172520264","https://doi.org/10.1007/s41060-026-01248-w","Dual-domain generative adversarial network with cross-domain structural regularization for bearing fault diagnosis",2026,0
+"forward","https://openalex.org/W7225662471","https://doi.org/10.1088/1361-6501/aebfbb","A novel zero-shot bearing fault diagnosis method based on physics-informed digital twin model and domain-alignment strategy",2026,0
+"forward","https://openalex.org/W7241615988","https://doi.org/10.1016/j.engappai.2026.116877","Zero-shot transfer learning for induction motor fault diagnosis using a physics based digital twin",2026,0
+"forward","https://openalex.org/W4399146120","https://doi.org/10.1007/978-3-031-49413-0_57","A Novel Ramanujan Digital Twin for Periodic Fault Feature Extraction of Rotating Machines",2024,0
+"forward","https://openalex.org/W4402203764","https://doi.org/10.1007/978-3-031-69483-7_41","Health Assessment of Split Torque Transmission System Using Improved Generative Adversarial Networks",2024,0
+"forward","https://openalex.org/W4416366848","https://doi.org/10.1109/iceiom65271.2025.11239869","A Deep Generative Digital Twin for the Health Monitoring of Rotating Machines",2025,0
+"forward","https://openalex.org/W7155033277","https://doi.org/10.3390/app16084028","Benchmarking Conditional GANs in Industrial Marble Texture Synthesis via a Dual-Evaluation Framework",2026,0
+"forward","https://openalex.org/W7168415415","https://doi.org/10.1109/i-smac65734.2025.11597769","Enhancing of System: Monitoring with Generative Type AI with IoT Support",2025,0
+"forward","https://openalex.org/W4390950026","https://doi.org/10.3103/s0027134923070251","Deep Learning Methods for Tasks of Creating Digital Twins for Technological Processes",2023,0
+"forward","https://openalex.org/W4408861665","https://doi.org/10.1109/icadeis65852.2025.10933275","Anomaly Detection on Gas Pipeline Operational Data Using Classic Seasonal Decomposition and Level Shift Anomaly Detection Architecture",2025,0
+"forward","https://openalex.org/W4412610561","https://doi.org/10.1109/hpcc64274.2024.00152","Anomaly Localization in Industrial Cyber-Physical Systems Via a Digital Twin-Driven Multi-Task Network",2024,0
+"forward","https://openalex.org/W4415077344","https://doi.org/10.37391/ijeer.130321","Chest X-ray Abnormality Detection Using Convolutional AutoEncoder Combined with Double Generative Adversarial Network (GAN)",2025,0
+"forward","https://openalex.org/W7161015631","https://doi.org/10.1071/ep25097","Transforming operational decisions into business outcomes with new-age process digital twins",2026,0
+"forward","https://openalex.org/W7170166330","https://doi.org/10.3390/pr14152381","ALSTMResNet: Active-Learning-Enhanced LSTMResNet as an Efficiency-Oriented Training Framework for Well Anomaly Monitoring Under Partial Labels",2026,0
+"forward","https://openalex.org/W7222641706","https://doi.org/10.3390/asi9100215","A Capability-Based Framework for Classifying and Evaluating Digital Twins in the Oil and Gas Industry",2026,0
+"forward","https://openalex.org/W7234420534","https://doi.org/10.5753/eniac.2026.30569","Subsea Valve Anomaly Detection: A Comparative Analysis of One-Class Deep Neural Network Architectures",2026,0
+"forward","https://openalex.org/W7239566200",NA,"Ontology-enhanced deep learning framework for anomaly detection in oil and gas production plants",2025,0
+"forward","https://openalex.org/W4412976760","https://doi.org/10.1109/dcoss-iot65416.2025.00164","Integrating Asset Administration Shell with an IIoT Platform for Human-Centric Digital Twins",2025,0
+"forward","https://openalex.org/W7166564325","https://doi.org/10.17073/2072-1633-2026-2-1548","Methodological basis for the development of a digital twin of an employee of the company",2026,0
+"forward","https://openalex.org/W7213661800","https://doi.org/10.1016/j.jii.2026.101211","A conceptual architecture for multi-agent digital twin systems in complex production environments: Insights from a systematic literature review",2026,0
+"forward","https://openalex.org/W7214076739","https://doi.org/10.3390/fi18100504","Knowledge-Graph-Enabled Product Digital Twin for State-Conditioned Recovery in Resilient Manufacturing-as-a-Service",2026,0
+"forward","https://openalex.org/W7128421937","https://doi.org/10.1007/s00170-026-17426-w","An automated generation method for digital twin geometric scenes based on image understanding",2026,0
+"forward","https://openalex.org/W7169588778","https://doi.org/10.1016/j.jii.2026.101163","Towards digital twin-driven wind tunnel testing: A review of architectures and enabling technologies",2026,0
+"forward","https://openalex.org/W7215086274","https://doi.org/10.46299/j.isjea.20260505.07","ІНТЕГРОВАНА АРХІТЕКТУРА DIGITAL TWIN ТА HARDWARE-IN-THE-LOOP ДЛЯ ПРОМИСЛОВИХ КІБЕРФІЗИЧНИХ СИСТЕМ",2026,0
+"forward","https://openalex.org/W7216344091","https://doi.org/10.1109/iciss71466.2026.11715555","Process-Centric Digital Twin for Agile Software Development Resource Allocation: A What-If Simulation Approach for Decision Support",2026,0
+"forward","https://openalex.org/W4411803532","https://doi.org/10.1007/s10586-026-06380-7","An edge intelligence framework with reinforcement learning for digital twins in industrial metaverse",2026,0
+"forward","https://openalex.org/W4412718524","https://doi.org/10.1007/978-3-031-98565-2_81","High Fidelity Digital Twin for Intelligent Rescue Response",2025,0
+"forward","https://openalex.org/W7172422686","https://doi.org/10.1109/2575-8411.2026.00019","Keep Fresh Digital Twins in UAV-Assisted IoT Networks by Exploiting Data Correlations",2026,0
+"forward","https://openalex.org/W7202186740","https://doi.org/10.1109/jsyst.2026.3715408","Drift-Adaptive Synchronization for Energy–Fidelity Tradeoffs in Digital Twin IoT Systems",2026,0
+"forward","https://openalex.org/W7214086059","https://doi.org/10.1109/miot.2026.3726897","Hierarchical Edge-Cloud Goal-Oriented Digital Twin for Loss Minimization in 6G Industrial Systems",2026,0
+"forward","https://openalex.org/W7220395342","https://doi.org/10.1145/3837062.3839098","Toward a Self-Evaluating Digital Twin for End-to-End Empty Packaging Return Management",2026,0
+"forward","https://openalex.org/W7239500504",NA,"A High-Fidelity Digital Twin Framework for IoT Networks",2025,0
+"forward","https://openalex.org/W7241966762","https://doi.org/10.3390/math14234393","A Task-Centric Framework for Synchronization-Aware Digital Twin Systems",2026,0
+"forward","https://openalex.org/W7172540497","https://doi.org/10.7717/peerj-cs.3929","The influence of digital twins on the rise of Industry 5.0: a scoping review covering future scope and research challenges",2026,0
+"forward","https://openalex.org/W7203748695","https://doi.org/10.1109/icndsa68777.2026.11652114","Digital Twin Simulations for Macroeconomic Policy Testing",2026,0
+"forward","https://openalex.org/W7224792738","https://doi.org/10.3390/app162110770","STLC Manager: Benchmarking LLM-Driven Model-to-Test Transformation and Test Case Optimization",2026,0

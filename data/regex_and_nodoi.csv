@@ -1,0 +1,67 @@
+Record_ID,DOI,Year,Title,Auto_Reason_Code,Audit_Batch,Verdict
+REC_1256,10.36680/J.ITCON.2025.058,2025,FROM COMPETENCY MAPPING TO DIGITAL TWIN INTEGRATION: DEVELOPING A NEXT-GEN DIGITAL PROJECT MANAGER MODEL FOR SMART CONSTRUCTION,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0422,10.1016/j.enbuild.2025.115567,2025,Innovative AI strategies for enhancing smart building operations through digital twins: A survey,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1056,10.3390/s25216650,2025,Development of an Advanced Multi-Layer Digital Twin Conceptual Framework for Underground Mining,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1170,10.1016/j.atech.2025.101257,2025,From sensors to insights: Technological trends in image-based high-throughput plant phenotyping,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0827,10.1016/j.jmsy.2026.04.027,2026,"Human-in-the-loop and large language models in smart manufacturing: Current applications, challenges, and perspectives",EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0268,10.3390/environments13090491,2026,A Conceptual Framework for an AI-Enabled Digital Twin Platform LCA for Megaconstruction Projects,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1402,10.3390/app142412056,2024,AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0913,10.3390/app16126210,2026,How Far from the Shore? Federated Maritime Intelligence for Autonomous Ship and Harbor Maneuvering,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0923,10.3390/app16020981,2026,"Cybersecurity and Resilience of Smart Grids: A Review of Threat Landscape, Incidents, and Emerging Solutions",EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0412,10.1109/ACCESS.2025.3555495,2025,Machine Learning and Digital-Twins-Based Internet of Robotic Things for Remote Patient Monitoring,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0812,10.1109/ColCACI71483.2026.11691500,2026,Cardiovascular Digital Twin Prototype for Technical Validation of Alerts in Home Telemonitoring,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1026,10.1109/ICVR70658.2026.11672618,2026,LCTexture-GS: Localized Custom Texture for Gaussian Splatting,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1147,10.3390/s25175265,2025,"AI-Powered Building Ecosystems: A Narrative Mapping Review on the Integration of Digital Twins and LLMs for Proactive Comfort, IEQ, and Energy Management",EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1405,10.52842/conf.caadria.2022.1.525,2022,DIGITAL TWIN-BASED RESILIENCE EVALUATION OF DISTRICT-SCALE ARCHETYPES A COVID-19 scenario case study using a university campus pilot,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_1198,10.1109/ACIT69831.2026.11700209,2026,Latency-Resilient Robotic Telesurgery via Digital Twin-Based Predictive Control,EC1_E1_Medical_Clinical,Stratified_Regex_Sample,Exclude
+REC_0886,10.1109/JCC72984.2026.00012,2026,OmniDroneX: An LLM-Assisted Holistic Drone-as-a-Service Ecosystem,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_1036,10.1016/j.ecoinf.2026.103635,2026,A conceptual architecture for AI-assisted Digital Twins in natural resource management,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0137,10.1016/j.compag.2025.111405,2026,A method for detecting the operational quality of tobacco harvesters based on digital twin and an improved YOLO v10,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0940,10.18280/jesa.590722,2026,Real-time Noise-Resilient Augmented Reality for Sustainable Industrial Maintenance in Industry 5.0,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0894,10.3390/su18199800,2026,Emerging Technologies for Sustainable Dwelling Refurbishment: A Bibliometric and Systematic Review,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_1076,10.3390/app16052550,2026,Automation and Sustainability—The Impact of AI on Energy Consumption and Other Key Features of Industry 4.0/5.0 Technologies,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0754,10.1088/1748-0221/20/05/P05016,2025,Anomaly prediction of blast furnace carbon emissions based on digital twin,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0335,10.3390/en15114173,2022,BIPV Modeling with Artificial Neural Networks: Towards a BIPV Digital Twin,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0310,10.1016/j.jfoodeng.2025.112726,2026,Toward a digital twin for beer quality control: development of a digital model integrating industrial process data and model-based fermentation descriptors,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0906,10.1145/3838079.3838120,2026,"An Intelligent Decision-Support Framework for the Precision Processing of Complex Fermented Fluids: Integrating Machine Learning, Multi-source Data Mining, and Monte Carlo Simulation",EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_1117,10.3390/su18020991,2026,"Leveraging Blockchain and Digital Twins for Low-Carbon, Circular Supply Chains: Evidence from the Moroccan Manufacturing Sector",EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0975,10.1016/j.procs.2026.03.052,2026,Open and Extendable Urban Digital Twins: Real-Time Data Pipelines and Conversational Interfaces for Sustainable Cities,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_1052,10.3390/su181910054,2026,Extended Reality Interfaces for a Geospatial Digital Twin: Immersive Visualization and Collaborative Decision Support for District-Scale Hydrogeological Risk Governance,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_1272,10.3390/machines13010036,2025,A Framework for Integrating Vision Transformers with Digital Twins in Industry 5.0 Context,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0003,10.1109/TGCN.2024.3403901,2024,Digital Twin-Driven Trust Management in Open RAN-Based Spatial Crowdsourcing Drone Services,EC1_E2_Agriculture_Ecology,Stratified_Regex_Sample,Exclude
+REC_0810,10.1016/j.aei.2025.104054,2026,Self-X-based secure human-cyber-physical system (SSHCPS) for autonomous manufacturing in the era of industry 5.0,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1210,10.5194/isprs-archives-XLIX-B4-2026-521-2026,2026,Multi-Sensor Spatial Data Fusion for Road Condition Monitoring Digital Twins,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1326,10.1016/j.procs.2025.02.049,2025,Conceptual Modeling for a Simulation-based Digital Twin in Human-Robot Collaboration,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_0709,10.1016/j.engappai.2025.113540,2026,Zero-shot prediction method for offshore platforms driven by multimodal feature fusion and information entropy measurement,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1333,10.1016/j.jnca.2023.103796,2024,Towards defining industry 5.0 vision with intelligent and softwarized wireless network architectures and services: A survey,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1381,10.5194/isprs-archives-XLVIII-4-W10-2024-139-2024,2024,Bridging past and present: cutting-edge technologies for predictive conservation of built cultural heritage,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_0868,10.3390/machines13121140,2025,Reinforcement Learning for Industrial Automation: A Comprehensive Review of Adaptive Control and Decision-Making in Smart Factories,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1223,10.3390/su18125920,2026,Responsive Architecture in Practice: BIM/DT/AI/IoT for Dynamic Fire Evacuation—A Comparative Case Study Analysis,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1029,10.1109/ACCESS.2026.3651980,2026,IoT-Enabled Model Predictive Control for Perishable Goods Production With Dynamic Spoilage Mitigation,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_0442,10.1016/j.ymssp.2026.114527,2026,A physics-guided evolutionary digital twin for progressive fault diagnosis in T0 neutron choppers,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1104,10.1007/s10845-025-02625-1,2026,COGNIMAN Digital Twin Architecture for Flexible Manufacturing,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Keep
+REC_0992,10.3390/s26051603,2026,Risks Related to Advanced Bridge Monitoring Technologies,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_0569,10.1016/j.ndteint.2024.103271,2025,"Structural health assessment of existing dams based on non-destructive testing, physics-based models and machine learning tools",EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_0902,10.1109/TICPS.2026.3733876,2026,LLM-Guided Hybrid Scheduling with Digital Twin Feedback for Heterogeneous Multi-Robot Aircraft Stringer Assembly,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1262,10.1109/CoDIT66093.2025.11321707,2025,A desktop learning factory for smart and resilient manufacturing based on digital twin and AI,EC1_E3_Civil_BIM_Heritage,Stratified_Regex_Sample,Exclude
+REC_1134,10.3390/app151910823,2025,"Industrial Scheduling in the Digital Era: Challenges, State-of-the-Art Methods, and Deep Learning Perspectives",EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0180,10.1109/ACCESS.2024.3516827,2024,Development of Digital Twin for FDM Printer With Preventive Cyber-Attack and Control Algorithms,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Keep
+REC_0048,10.1007/s40192-024-00360-8,2024,Anomaly Detection in Materials Digital Twins with Multiscale ICME for Additive Manufacturing,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1372,10.1145/3652037.3663946,2024,Enhancing Human-Machine Interactions: A Novel Framework for AR-Based Digital Twin Systems in Industrial Environments,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1087,10.1007/s10845-025-02585-6,2026,Reinforcement learning in dynamic job shop scheduling: a comprehensive review of AI-driven approaches in modern manufacturing,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1063,10.3390/s25030845,2025,Smart Maintenance Solutions: AR- and VR-Enhanced Digital Twin Powered by FIWARE,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0485,10.1142/S0219843625400183,2026,A Human-Centric Digital Twin: Deep Learning-Based Recognition of Human Operation Scenarios for Robotics-Assisted Power Grid Monitoring,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0774,10.1364/JOCN.603839,2026,PPO-based adaptive cost-sensitive scheme for class-imbalanced failure management in optical networks,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1303,10.1109/ACCESS.2025.3546085,2025,Digital Twin With Soft Actor-Critic Reinforcement Learning for Transitioning From Industry 4.0 to 5.0,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0182,10.1038/s41598-024-75112-x,2024,Fault diagnosis of reducers based on digital twins and deep learning,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1150,10.1049/cit2.70171,2026,A Novel Single-Encounter-Emphasise-Attention Neural Network for Predictive Maintenance in Urban Infrastructure,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0788,10.3390/systems14101321,2026,Digital Twin Ready Predictive Risk Management of Subsurface Injection Nodes Using Mechanics Informed Cross Fault Machine Learning,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0023,10.1109/ACCESS.2025.3623294,2025,Cognitive Digital Twin Framework With Virtual Reality for Interactive Control of Solar PV Infrastructure,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_1155,10.3390/jcp6020065,2026,An Examination of LPWAN Security in Maritime Applications,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0339,10.1109/JLT.2026.3655186,2026,Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning,EC1_E4_VR_Traffic_NonIIoT,Stratified_Regex_Sample,Exclude
+REC_0026,,2026,Enhancing data anomaly prediction and real-time physical problem detection with Digital Twins and Cognitive Super Digital Twins,EC1_Missing_DOI,No_DOI_Review,Keep
+REC_0055,,2023,Digital Twins for Smart Home Gadget Threat Prediction using Deep Convolution Neural Network,EC1_Missing_DOI,No_DOI_Review,Exclude
+REC_0197,,2026,Policy-Guarded Explainable ML-LLM Framework for Data-Driven Control in Digital Twin Surrogate,EC1_Missing_DOI,No_DOI_Review,Exclude
+REC_0254,,2025,Power Line Fault Detection Combining Deep Learning and Digital Twin Model,EC1_Missing_DOI,No_DOI_Review,Exclude
+REC_0319,,2026,Vector Quantization of Complex Sensor Data in Limited Network Bandwidth and Edge Hardware Constrained Digital Twins,EC1_Missing_DOI,No_DOI_Review,Keep
+REC_0773,,2023,Intelligent Mechanisms for PdM in Automotive Machinery: A Comprehensive Analysis using ML/DL,EC1_Missing_DOI,No_DOI_Review,Exclude

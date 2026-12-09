@@ -12,3 +12,4 @@ __pycache__/
 **/*.quarto_ipynb
 CITATION.cff
 .venv
+R/test.R
